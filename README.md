@@ -1,0 +1,27 @@
+# claude-skills
+
+個人用の [Claude Code](https://claude.com/claude-code) スキル集。複数PCで共有するためのリポジトリ。
+
+## インストール（別PC / 新環境）
+
+`~/.claude/skills` としてクローンする:
+
+```bash
+git clone git@github.com:asaka-shu/claude-skills.git ~/.claude/skills
+```
+
+すでに `~/.claude/skills` がある場合は、必要なスキルフォルダだけコピーするか、退避してからクローンする。
+
+## Docker コンテナで使う
+
+プロジェクトをコンテナで管理している場合は、使いたいスキルのフォルダをコンテナ内の
+`~/.claude/skills/`（または プロジェクトの `.claude/skills/`）にコピーして配置する。
+
+## 収録スキル
+
+| スキル | 説明 |
+|--------|------|
+| `grill-with-docs` | 計画・設計を問い詰めつつ、ADRと用語集を作るセッション（`grilling` + `domain-modeling`）|
+| `grilling` | 計画・設計を1問ずつ徹底的にインタビューして磨く |
+| `domain-modeling` | 用語集（CONTEXT.md）とADRを書きながらドメインモデルを構築 |
+| `grill-me` | 計画を問い詰めるシンプル版 |
