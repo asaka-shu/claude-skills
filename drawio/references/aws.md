@@ -4,9 +4,10 @@ AWS 2026 アイコン（`mxgraph.aws4`）で構成図を描くときの規約。
 
 ## 原則
 
-- **2層レンダリング + 座標手置き**。ELK 自動レイアウト（`--layout`）は**使わない**。
-  複数レイヤーがあると ELK は全ノードを (0,0) に潰す。VPC / AZ / Subnet の入れ子は
-  どのみち ELK が意図を汲めないので、座標は自分で決めて PNG 検証で直す。
+- **3層レンダリング + 座標手置き**（`zone_layer` → `edge_layer` → `shape_layer`）。
+  ELK 自動レイアウト（`--layout`）は**使わない**。複数レイヤーがあると ELK は全ノードを
+  (0,0) に潰す。VPC / AZ / Subnet の入れ子はどのみち ELK が意図を汲めないので、
+  座標は自分で決めて PNG 検証で直す。
 - アイコン名は**推測しない**。`references/aws-icons.tsv` を grep して実在を確かめる。
 - ラベルはアイコンの**下**に置く（`verticalLabelPosition=bottom;verticalAlign=top`）。
 
@@ -121,27 +122,30 @@ AWS Cloud
 
 利用者・オンプレ・SaaS など AWS の外にあるものは `parent="1"`（AWS Cloud の外）に置く。
 
-## 2層レンダリング
+## 3層レンダリング
 
 mxGraph は同一レイヤー内では edge を常に vertex より手前に描く。アイコンの上を線が
-横切るのを防ぐため、レイヤーを 2 枚にして **edge を下、shape を上**にする。
+横切るのを防ぐため、レイヤーを分けて **境界を最背面、edge を中、shape を手前**にする。
 
 ```xml
 <mxGraphModel adaptiveColors="auto">
   <root>
     <mxCell id="0"/>
+    <mxCell id="zone_layer" parent="0"/>
     <mxCell id="edge_layer" parent="0"/>
     <mxCell id="shape_layer" parent="0"/>
-    ...vertex は parent="shape_layer" またはグループ id...
-    ...edge は parent="edge_layer"...
   </root>
 </mxGraphModel>
 ```
 
-- 後に宣言したレイヤーが手前。`edge_layer` を先、`shape_layer` を後に書く
-- グループ（container）は `parent="shape_layer"` に置き、その子は `parent="<group_id>"`
-- edge は `parent="edge_layer"` に置く。`source` / `target` は別レイヤーのセルを指してよい
+- 最上位のグループ（AWS Cloud など）は `parent="zone_layer"`。その子は `parent="<group_id>"`
+- アイコンでグループに属さないもの（利用者、オンプレ、SaaS）は `parent="shape_layer"`
+- edge は `parent="edge_layer"`。`source` / `target` は別レイヤーのセルを指してよい
+- **Public / Private subnet は `fillColor` を持つ。** グループを `shape_layer` に置くと
+  その塗りが `edge_layer` を覆い、内部の線がすべて消える。必ず `zone_layer` に置く
 - **この構成では `--layout` を絶対に付けない**（全ノードが (0,0) に潰れる）
+
+理由の詳細は `SKILL.md` の「なぜ 3 層が要るか」。
 
 ## 座標の決め方
 
@@ -156,8 +160,11 @@ mxGraph は同一レイヤー内では edge を常に vertex より手前に描�
 edge は既定で直交ルーティングにする:
 
 ```
-edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#545B64;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#545B64;
+edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#545B64;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#545B64;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;
 ```
+`labelBackgroundColor` と `exitX`/`entryX` は省略しない。理由と間隔の目安は
+`SKILL.md` の「線のラベルを読めるようにする」を見ること。
+
 
 ## 落とし穴
 
@@ -165,7 +172,8 @@ edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#545B64;strokeWidth=2
 |------|------|------|
 | アイコンの線が黒い | `strokeColor` 未指定 | resource は `strokeColor=#ffffff` |
 | 線画アイコンが真っ黒な塊になる | kind=shape に resource 用 style を使った | `strokeColor=none` にして `fillColor` で色を付ける |
-| 図が (0,0) に潰れた | 2層構成に `--layout` を付けた | `--layout` を外す |
+| **線が1本も見えない / 一部だけ見える** | 塗りのある境界を `shape_layer` に置き、`edge_layer` を覆った | 境界を `zone_layer` へ移す |
+| 図が (0,0) に潰れた | 複数レイヤー構成に `--layout` を付けた | `--layout` を外す |
 | グループの子がはみ出す | 子座標をグループ相対でなく絶対で書いた | `parent` を付けたら座標は相対 |
 | ラベルがアイコンに重なる | `verticalLabelPosition` 未指定 | `verticalLabelPosition=bottom;verticalAlign=top` |
 | 図に何も出ない | 存在しない `resIcon` 名 | TSV を grep して実在名を使う |

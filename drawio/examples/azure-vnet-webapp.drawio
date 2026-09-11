@@ -1,12 +1,13 @@
 <mxGraphModel adaptiveColors="auto">
   <root>
     <mxCell id="0"/>
+    <mxCell id="zone_layer" parent="0"/>
     <mxCell id="edge_layer" parent="0"/>
     <mxCell id="shape_layer" parent="0"/>
     <mxCell id="users" value="利用者" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/identity/Users.svg;" vertex="1" parent="shape_layer">
       <mxGeometry x="40" y="230" width="64" height="70" as="geometry"/>
     </mxCell>
-    <mxCell id="sub" value="Subscription: prod" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0078D4;strokeWidth=2;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#0078D4;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="shape_layer">
+    <mxCell id="sub" value="Subscription: prod" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0078D4;strokeWidth=2;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#0078D4;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="zone_layer">
       <mxGeometry x="200" y="40" width="928" height="680" as="geometry"/>
     </mxCell>
     <mxCell id="rg" value="Resource Group: rg-web-prod" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#888888;strokeWidth=1;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#666666;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="sub">

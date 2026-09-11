@@ -19,9 +19,12 @@ Azure のアイコンは **SVG 画像への参照**であり、AWS のような�
 
 ## 原則
 
-- **2層レンダリング + 座標手置き**。ELK 自動レイアウト（`--layout`）は**使わない**
-  （複数レイヤーがあると全ノードが (0,0) に潰れる）。詳細は `references/aws.md` の
-  「2層レンダリング」「座標の決め方」と同じ運用にする。
+- **3層レンダリング + 座標手置き**（`zone_layer` → `edge_layer` → `shape_layer`）。
+  ELK 自動レイアウト（`--layout`）は**使わない**（複数レイヤーがあると全ノードが
+  (0,0) に潰れる）。詳細は `references/aws.md` の「3層レンダリング」「座標の決め方」
+  と同じ運用にする。
+- **Subscription は `zone_layer` に置く。** VNet は `fillColor=#E6F2FB` を持つので、
+  境界を `shape_layer` に置くとその塗りが `edge_layer` を覆い、VNet 内部の線が消える。
 - アイコンのパスは**推測しない**。`references/azure-icons.tsv` を grep して実在を確かめる。
 - 画像の解決には draw.io Desktop が必要。CLI エクスポートでは正しく描画される。
 
@@ -142,8 +145,11 @@ VNet の外・Resource Group の中に置く。利用者やインターネット
 ## edge の既定
 
 ```
-edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5A5A5A;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#5A5A5A;
+edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5A5A5A;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#5A5A5A;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;
 ```
+`labelBackgroundColor` と `exitX`/`entryX` は省略しない。理由と間隔の目安は
+`SKILL.md` の「線のラベルを読めるようにする」を見ること。
+
 
 ## 落とし穴
 
@@ -153,4 +159,5 @@ edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5A5A5A;strokeWidth=2
 | アイコンが縦横に潰れる | 正方形サイズを強制した | TSV の w / h をそのまま使う |
 | 色を変えたのに反映されない | 画像なので `fillColor` は効かない | 色を変える要件なら別表現を検討する |
 | 境界が入れ子にならない | `container=1` を付けていない | コンテナ側に `container=1;collapsible=0;` |
-| 図が (0,0) に潰れた | 2層構成に `--layout` を付けた | `--layout` を外す |
+| **線が1本も見えない / 一部だけ見える** | 塗りのある境界を `shape_layer` に置き、`edge_layer` を覆った | 境界を `zone_layer` へ移す |
+| 図が (0,0) に潰れた | 複数レイヤー構成に `--layout` を付けた | `--layout` を外す |

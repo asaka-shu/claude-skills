@@ -7,7 +7,7 @@
 - **単層 + 自動レイアウト**。座標は自分で計算しない。
   Mermaid で書けるものは Mermaid で書き、draw.io の変換に任せる。
   XML で書く場合は ELK（`--layout`）に配置を任せる。
-  AWS/Azure のような 2層レンダリングは**しない**（ELK が効かなくなる）。
+  AWS/Azure/オンプレのような複数レイヤー構成は**しない**（ELK が効かなくなる）。
 - 色には意味を持たせる。飾りで色を付けない。
 - ラベルは依頼者の言語に合わせる。
 
@@ -61,8 +61,11 @@ rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf
 ### edge の既定
 
 ```
-edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#666666;strokeWidth=1;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;
+edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#666666;strokeWidth=1;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;
 ```
+`labelBackgroundColor` と `exitX`/`entryX` は省略しない。理由と間隔の目安は
+`SKILL.md` の「線のラベルを読めるようにする」を見ること。
+
 
 - 非同期は破線: `dashed=1;dashPattern=6 4;`
 - 双方向は `startArrow=blockThin;startFill=1;`

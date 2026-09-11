@@ -18,8 +18,10 @@ jgraph 公式スキル（`jgraph/drawio-mcp`）をベースに、AWS / Azure / �
 |------------|-------------|
 | AWS のサービスが出てくる構成図 | `references/aws.md` |
 | Azure のサービスが出てくる構成図 | `references/azure.md` |
+| オンプレ / 社内システム構成図（自前のサーバー・機器・DB、どのアプリがどのDBに繋がるか） | `references/onprem.md` |
 | それ以外すべて（フロー、シーケンス、ER、クラス、C4、依存関係…） | `references/dev.md` |
 | AWS と Azure が混在 | 両方読み、外側の境界を分けて描く |
+| クラウドとオンプレが混在（ハイブリッド） | 該当クラウド + `onprem.md`。境界を分けて描く |
 
 必要になってから読む。全部読まない。
 
@@ -42,11 +44,58 @@ XML を直接書くときは `references/xml.md`、Mermaid で書くときは
 
 | ドメイン | レイヤー | 配置 |
 |----------|---------|------|
-| AWS / Azure | **2層**（`edge_layer` → `shape_layer`） | 座標を自分で置く |
+| AWS / Azure / オンプレ | **3層**（`zone_layer` → `edge_layer` → `shape_layer`） | 座標を自分で置く |
 | dev | 単層（`id="1"`） | Mermaid の自動配置、または ELK `--layout` |
 
-**2層構成に `--layout` を付けてはいけない。全ノードが (0,0) に潰れる。**
-これは実測で確認済みの制約で、両立できない。
+```xml
+<mxGraphModel adaptiveColors="auto">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="zone_layer" parent="0"/>
+    <mxCell id="edge_layer" parent="0"/>
+    <mxCell id="shape_layer" parent="0"/>
+  </root>
+</mxGraphModel>
+```
+
+後に宣言したレイヤーほど手前。役割はこう分ける。
+
+| レイヤー | 何を置くか |
+|----------|-----------|
+| `zone_layer` | **最上位の境界コンテナ**（AWS Cloud、Subscription、社内LAN など） |
+| `edge_layer` | **すべての edge** |
+| `shape_layer` | アイコン、および境界に属さない単独の図形・凡例 |
+
+境界コンテナの**子**（入れ子の内側の境界やアイコン）は `parent="<container_id>"` に
+するので、レイヤー指定は要らない。座標はコンテナ左上からの相対になる。
+
+**なぜ 3 層が要るか（実測）**：`fillColor` を持つ境界コンテナを `shape_layer` に置くと、
+その塗りが背面の `edge_layer` を覆い、**内部や交差する線がすべて見えなくなる**。
+枠線だけ（`fillColor=none`）なら 2 層でも見えるが、AWS の Public/Private subnet、
+Azure の VNet、オンプレの DMZ / 社内LAN は塗りを持つため必ず踏む。
+境界を最背面の専用レイヤーに追い出せば、塗りは線の下、線はアイコンの下に収まる。
+
+**この構成に `--layout` を付けてはいけない。全ノードが (0,0) に潰れる。**
+これも実測で確認済みの制約で、複数レイヤーと ELK は両立できない。
+
+### 線のラベルを読めるようにする（全ドメイン共通）
+
+図が読みにくくなる原因の大半はここ。**ラベル付きの edge を書くときは必ず守る。**
+
+1. **`labelBackgroundColor=#ffffff` を必ず付ける。** これが無いと、ラベルが背後の
+   線・枠線・他のラベルと重なって読めなくなる。省略可のオプションではない
+2. **`exitX` / `exitY` / `entryX` / `entryY` を明示する。** 自動ルーティングに任せると
+   線が無関係な図形を経由し、ラベルがその図形の上に乗る
+   （例: 右から出て左に入る = `exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;`）
+3. **ラベルが載る区間の長さを確保する。** ラベルは線の中点に置かれるので、
+   図形の間隔が足りないとラベルが隣の図形にはみ出す。目安は
+   **日本語 1 文字 ≒ 12px + 余白 40px**。`ログ・メトリクス`（8文字）なら 140px 空ける
+4. 2 要素以上のラベルは `&#xa;` で改行して横幅を抑える（`5432/tcp&#xa;読み書き`）
+5. それでも収まらないときは、**ラベルを削るのではなく図形の間隔を広げる**。
+   中点からずらしたいときだけ `<mxPoint x="0" y="30" as="offset"/>` を geometry に入れる
+
+枠線（コンテナ）を跨ぐ線は特に危ない。ラベルの位置が枠線に重なるなら、
+その図形を枠から離すか offset でずらす。
 
 ### 4. 生成する
 
@@ -190,8 +239,8 @@ grep -oE "shape=mxgraph\.gcp[0-9a-z_.]+" /tmp/gcp.js | sort -u | head -40
 ```
 
 `id="0"` がルート、`id="1"` が既定レイヤー。単層ならすべて `parent="1"`。
-2層にするときは `id="1"` の代わりに `edge_layer` / `shape_layer` を `parent="0"` で並べる
-（後に書いた方が手前）。
+複数レイヤーにするときは `id="1"` の代わりに `zone_layer` / `edge_layer` / `shape_layer`
+を `parent="0"` で並べる（後に書いた方が手前）。
 
 詳細（スタイル一覧、edge ルーティング、コンテナ、レイヤー、タグ、メタデータ、
 ダークモード）は `references/xml.md`。
@@ -209,7 +258,8 @@ grep -oE "shape=mxgraph\.gcp[0-9a-z_.]+" /tmp/gcp.js | sort -u | head -40
 
 | 症状 | 原因 | 対処 |
 |------|------|------|
-| 全ノードが (0,0) に潰れた | 2層構成に `--layout` を付けた | `--layout` を外す。2層と ELK は併用不可 |
+| 全ノードが (0,0) に潰れた | 複数レイヤー構成に `--layout` を付けた | `--layout` を外す。複数レイヤーと ELK は併用不可 |
+| 線が1本も見えない / 一部だけ見える | 塗りのある境界コンテナを `shape_layer` に置き、`edge_layer` を覆った | 境界を `zone_layer` へ移す |
 | CLI が見つからない | Desktop 未導入 | XML を直接書いて `.drawio` / `url` で渡す |
 | Mermaid → PNG が落ちる | `.mmd` から直接 `-e` 付き書き出しは現行 Desktop で壊れている | `-f xml` で `.drawio` にしてから書き出す |
 | Mermaid から空の図 | 型キーワードの綴り違い、ノード ID やラベルの文法エラー | `references/mermaid.md` を確認 |

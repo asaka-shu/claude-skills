@@ -1,0 +1,77 @@
+<mxGraphModel adaptiveColors="auto">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="zone_layer" parent="0"/>
+    <mxCell id="edge_layer" parent="0"/>
+    <mxCell id="shape_layer" parent="0"/>
+    <mxCell id="zone_ext" value="インターネット" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;strokeWidth=1;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#666666;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="zone_layer">
+      <mxGeometry x="40" y="180" width="220" height="200" as="geometry"/>
+    </mxCell>
+    <mxCell id="laptop" value="リモート勤務者" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.laptop;" vertex="1" parent="zone_ext">
+      <mxGeometry x="80" y="70" width="60" height="33" as="geometry"/>
+    </mxCell>
+    <mxCell id="zone_dmz" value="DMZ  192.168.0.0/24" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff6e6;strokeColor=#d79b00;strokeWidth=2;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#d79b00;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="zone_layer">
+      <mxGeometry x="300" y="120" width="220" height="320" as="geometry"/>
+    </mxCell>
+    <mxCell id="fw" value="ファイアウォール" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.firewall;" vertex="1" parent="zone_dmz">
+      <mxGeometry x="80" y="50" width="60" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="proxy" value="リバースプロキシ" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.proxy_server;" vertex="1" parent="zone_dmz">
+      <mxGeometry x="78" y="210" width="63" height="63" as="geometry"/>
+    </mxCell>
+    <mxCell id="zone_lan" value="社内LAN  192.168.10.0/24" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef3fa;strokeColor=#6c8ebf;strokeWidth=2;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#6c8ebf;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="zone_layer">
+      <mxGeometry x="560" y="40" width="900" height="620" as="geometry"/>
+    </mxCell>
+    <mxCell id="users" value="社内クライアント" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.users;" vertex="1" parent="zone_lan">
+      <mxGeometry x="30" y="340" width="54" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="zone_srv" value="サーバーセグメント  192.168.10.0/25" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6c8ebf;strokeWidth=1;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#6c8ebf;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="zone_lan">
+      <mxGeometry x="170" y="50" width="250" height="330" as="geometry"/>
+    </mxCell>
+    <mxCell id="appA" value="業務システムA&#xa;（外部公開）" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.virtual_server;" vertex="1" parent="zone_srv">
+      <mxGeometry x="98" y="60" width="55" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="appB" value="業務システムB&#xa;（社内専用）" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.virtual_server;" vertex="1" parent="zone_srv">
+      <mxGeometry x="98" y="210" width="55" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="zone_db" value="DBセグメント  192.168.20.0/24" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6c8ebf;strokeWidth=1;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontSize=12;fontColor=#6c8ebf;container=1;collapsible=0;pointerEvents=0;" vertex="1" parent="zone_lan">
+      <mxGeometry x="570" y="50" width="300" height="530" as="geometry"/>
+    </mxCell>
+    <mxCell id="db" value="社内DB&#xa;PostgreSQL 16" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;verticalAlign=middle;align=center;" vertex="1" parent="zone_db">
+      <mxGeometry x="105" y="60" width="90" height="90" as="geometry"/>
+    </mxCell>
+    <mxCell id="standby" value="スタンバイDB&#xa;（待機中）" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontColor=#666666;verticalAlign=middle;align=center;" vertex="1" parent="zone_db">
+      <mxGeometry x="105" y="230" width="90" height="90" as="geometry"/>
+    </mxCell>
+    <mxCell id="nas" value="バックアップNAS" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.nas_filer;" vertex="1" parent="zone_db">
+      <mxGeometry x="110" y="410" width="80" height="28" as="geometry"/>
+    </mxCell>
+    <mxCell id="legend" value="&lt;b&gt;凡例&lt;/b&gt;&#xa;── 同期通信（実線）&#xa;┄┄ 非同期・バッチ（破線）&#xa;&#xa;■ DMZ　■ 社内LAN　□ 外部&#xa;&#xa;更新日: 2026-09-11&#xa;正: docs/network-design.md" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#333333;" vertex="1" parent="shape_layer">
+      <mxGeometry x="40" y="440" width="220" height="140" as="geometry"/>
+    </mxCell>
+    <mxCell id="e1" value="VPN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#666666;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="laptop" target="fw">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e2" value="443/tcp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#666666;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="fw" target="proxy">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e3" value="HTTP 8080/tcp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#666666;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="proxy" target="appA">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e4" value="社内アクセス&#xa;HTTPS 443/tcp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#666666;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="users" target="appB">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e5" value="5432/tcp&#xa;読み書き" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#666666;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="appA" target="db">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e6" value="5432/tcp&#xa;参照のみ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#666666;strokeWidth=2;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="appB" target="db">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e7" value="レプリケーション" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#999999;strokeWidth=1;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#999999;labelBackgroundColor=#ffffff;dashed=1;dashPattern=6 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="db" target="standby">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e8" value="日次バックアップ&#xa;02:00" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#999999;strokeWidth=1;endArrow=blockThin;endFill=1;fontSize=11;fontColor=#999999;labelBackgroundColor=#ffffff;dashed=1;dashPattern=6 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="edge_layer" source="standby" target="nas">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>
