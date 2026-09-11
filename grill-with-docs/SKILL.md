@@ -4,30 +4,16 @@ description: A relentless interview to sharpen a plan or design, which also crea
 disable-model-invocation: true
 ---
 
-Run a `/grilling` session, using the `/domain-modeling` skill.
+`/domain-modeling` スキルを使いながら `/grilling` セッションを実行してください。
 
-## Answer format
+## 回答の形式
 
-Default to asking questions with the `AskUserQuestion` tool (2–4 concrete options),
-rather than as free-form text the user has to type out. The tool always adds an
-editable "Other" field, so the user can still write a custom answer.
+質問は原則として `AskUserQuestion` ツール（具体的な選択肢2〜4個）で行ってください。「なぜこのアプローチなのか?」「制約は何か?」「どのシナリオが重要か?」といった自由回答型の掘り下げ質問でも同様です。コードベースやこれまでの会話から分かっていることをもとに、もっともらしい選択肢はあなた自身が提案してください。このツールには常に編集可能な「Other（その他）」欄が追加されるので、どの選択肢も合わない場合はユーザーが自由記述で答えられます。ただし、毎回ゼロから入力させるべきではありません。
 
-Choose the format by question type:
+妥当な選択肢をまったく提案できない場合（固有名詞、人名、妥当な候補のない数値など）に限り、通常の自由記述で質問してください。
 
-- **Decisions → selection.** When the question is "which of these?" (an architectural
-  choice, a yes/no, picking between named alternatives), use `AskUserQuestion` with
-  concrete options.
-- **Elicitation → free text.** When the question is genuinely open — "why this
-  approach?", "what are the constraints?", "what scenarios matter?" — ask it as plain
-  text. The value is in the user's own words; don't force 2–4 options that would
-  narrow their thinking prematurely.
+その他のルール:
 
-Other rules:
-
-- **One question at a time.** Put a single question in each `AskUserQuestion` call;
-  asking several at once is bewildering.
-- **Show your recommendation.** For selection questions, place the recommended option
-  first and append `(推奨)` to its label, matching the `/grilling` rule that every
-  question carries a recommended answer.
-- **Explore before asking.** If a question can be answered by reading the codebase,
-  do that instead of asking.
+- **質問は一度に1つずつ。** 1回の `AskUserQuestion` 呼び出しには質問を1つだけ入れてください。複数を一度に問うと混乱を招きます。
+- **推奨を示す。** 選択式の質問では、推奨する選択肢を先頭に置き、そのラベルに `(推奨)` を付けてください。これは「各質問に推奨回答を添える」という `/grilling` のルールに沿っています。
+- **質問の前に調べる。** コードベースを読めば答えられる質問は、質問せずに自分で調べてください。
