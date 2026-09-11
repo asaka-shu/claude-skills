@@ -26,3 +26,4 @@ git clone git@github.com:asaka-shu/claude-skills.git ~/.claude/skills
 | `domain-modeling` | 用語集（CONTEXT.md）とADRを書きながらドメインモデルを構築 |
 | `grill-me` | 計画を問い詰めるシンプル版 |
 | `drawio` | draw.io の図を生成し、PNG に書き出して自己検証する（AWS / Azure / 一般開発） |
+| `html` | 概念・仕組み・調査内容を HTML の視覚的な説明ドキュメントにする |
