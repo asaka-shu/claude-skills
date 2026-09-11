@@ -27,3 +27,4 @@ git clone git@github.com:asaka-shu/claude-skills.git ~/.claude/skills
 | `grill-me` | 計画を問い詰めるシンプル版 |
 | `drawio` | draw.io の図を生成し、PNG に書き出して自己検証する（AWS / Azure / 一般開発） |
 | `html` | 概念・仕組み・調査内容を HTML の視覚的な説明ドキュメントにする |
+| `skill-creator` | スキルの作成・改善と、eval によるトリガー精度・性能の測定（Anthropic 公式 / Apache-2.0） |
