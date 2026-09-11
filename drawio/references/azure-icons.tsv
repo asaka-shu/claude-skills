@@ -1,0 +1,702 @@
+image	label	category	w	h
+img/lib/azure2/ai_machine_learning/AI_Foundry.svg	AI Foundry	AI and Machine Learning	64	68
+img/lib/azure2/ai_machine_learning/AI_Foundry_IQ.svg	AI Foundry IQ	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/AI_Studio.svg	AI Studio	AI and Machine Learning	64	68
+img/lib/azure2/ai_machine_learning/Anomaly_Detector.svg	Anomaly Detector	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Azure_Applied_AI.svg	Applied AI	AI and Machine Learning	68	52
+img/lib/azure2/ai_machine_learning/Azure_Machine_Learning.svg	Azure Machine Learning	AI and Machine Learning	68	59
+img/lib/azure2/ai_machine_learning/Batch_AI.svg	Batch AI	AI and Machine Learning	48	68
+img/lib/azure2/ai_machine_learning/Bonsai.svg	Bonsai	AI and Machine Learning	68	66
+img/lib/azure2/ai_machine_learning/Bot_Services.svg	Bot Services	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Computer_Vision.svg	Computer Vision	AI and Machine Learning	68	68
+img/lib/azure2/app_services/Search_Services.svg	Cognitive Search	AI and Machine Learning	68	49
+img/lib/azure2/ai_machine_learning/Cognitive_Services.svg	Cognitive Services	AI and Machine Learning	68	48
+img/lib/azure2/ai_machine_learning/Content_Moderators.svg	Content Moderators	AI and Machine Learning	68	63
+img/lib/azure2/ai_machine_learning/Custom_Vision.svg	Custom Vision	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Azure_Experimentation_Studio.svg	Experimentation Studio	AI and Machine Learning	68	56
+img/lib/azure2/ai_machine_learning/Face_APIs.svg	Face APIs	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Form_Recognizers.svg	Form Recognizers	AI and Machine Learning	63	68
+img/lib/azure2/ai_machine_learning/Foundry_Agent_Service.svg	Foundry Agent Service	AI and Machine Learning	61	68
+img/lib/azure2/ai_machine_learning/Foundry_Application.svg	Foundry Application	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Foundry_Control_Plane.svg	Foundry Control Plane	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Foundry_Labs.svg	Foundry Labs	AI and Machine Learning	63	68
+img/lib/azure2/ai_machine_learning/Foundry_Local.svg	Foundry Local	AI and Machine Learning	66	68
+img/lib/azure2/ai_machine_learning/Foundry_Models.svg	Foundry Models	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Foundry_Project.svg	Foundry Project	AI and Machine Learning	68	56
+img/lib/azure2/ai_machine_learning/FRD_QA.svg	FRD QA	AI and Machine Learning	62	68
+img/lib/azure2/ai_machine_learning/Genomics.svg	Genomics	AI and Machine Learning	36	68
+img/lib/azure2/ai_machine_learning/Immersive_Readers.svg	Immersive Readers	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Language_Services.svg	Language	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Cognitive_Services_Decisions.svg	Cognitive Services Decisions	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Content_Safety.svg	Content Safety	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Language_Understanding.svg	Language Understanding	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Machine_Learning.svg	Machine Learning	AI and Machine Learning	64	68
+img/lib/azure2/ai_machine_learning/Machine_Learning_Studio_Classic_Web_Services.svg	Machine Learning Studio - Classic Web Services	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Machine_Learning_Studio_Web_Service_Plans.svg	Machine Learning Studio - Web Service Plans	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Machine_Learning_Studio_Workspaces.svg	Machine Learning Studio - Workspaces	AI and Machine Learning	68	68
+img/lib/azure2/compute/Metrics_Advisor.svg	Metrics Advisor	AI and Machine Learning	55	68
+img/lib/azure2/ai_machine_learning/Azure_Object_Understanding.svg	Object Understanding	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Azure_OpenAI.svg	OpenAI	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Personalizers.svg	Personalizers	AI and Machine Learning	68	55
+img/lib/azure2/ai_machine_learning/Planetary_Computer_Pro.svg	Planetary Computer Pro	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/QnA_Makers.svg	QnA Makers	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Serverless_Search.svg	Serverless Search	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Speech_Services.svg	Speech Services	AI and Machine Learning	68	68
+img/lib/azure2/ai_machine_learning/Translator_Text.svg	Translator Text	AI and Machine Learning	68	68
+img/lib/azure2/analytics/Analysis_Services.svg	Analysis Services	Analytics	63	48
+img/lib/azure2/databases/Azure_Data_Explorer_Clusters.svg	Data Explorer Clusters	Analytics	68	68
+img/lib/azure2/databases/Data_Factory.svg	Data Factories	Analytics	68	68
+img/lib/azure2/analytics/Data_Lake_Analytics.svg	Data Lake Analytics	Analytics	68	68
+img/lib/azure2/analytics/Data_Lake_Store_Gen1.svg	Data Lake Store Gen1	Analytics	64	52
+img/lib/azure2/analytics/Azure_Databricks.svg	Databricks	Analytics	63	68
+img/lib/azure2/analytics/Endpoint_Analytics.svg	Endpoint Analytics	Analytics	68	68
+img/lib/azure2/analytics/Event_Hub_Clusters.svg	Event Hub Clusters	Analytics	64	52
+img/lib/azure2/analytics/Event_Hubs.svg	Event Hubs	Analytics	67	60
+img/lib/azure2/analytics/HD_Insight_Clusters.svg	HD Insight Clusters	Analytics	63	62
+img/lib/azure2/analytics/Log_Analytics_Workspaces.svg	Log Analytics Workspaces	Analytics	64	64
+img/lib/azure2/analytics/Power_BI_Embedded.svg	Power BI Embedded	Analytics	51	68
+img/lib/azure2/analytics/Power_Platform.svg	Power Platform	Analytics	65	68
+img/lib/azure2/networking/Private_Link_Hub.svg	Private Link Services	Analytics	59	68
+img/lib/azure2/analytics/Stream_Analytics_Jobs.svg	Stream Analytics Jobs	Analytics	68	58
+img/lib/azure2/analytics/Azure_Synapse_Analytics.svg	Synapse Analytics	Analytics	60	69
+img/lib/azure2/analytics/Azure_Workbooks.svg	Workbooks	Analytics	68	68
+img/lib/azure2/app_services/API_Management_Services.svg	API Management Services	App Services	65	60
+img/lib/azure2/app_services/App_Service_Certificates.svg	App Service Certificates	App Services	70	64
+img/lib/azure2/app_services/App_Service_Domains.svg	App Service Domains	App Services	65	52
+img/lib/azure2/app_services/App_Service_Environments.svg	App Service Environments	App Services	64	64
+img/lib/azure2/app_services/App_Service_Plans.svg	App Service Plans	App Services	64	64
+img/lib/azure2/app_services/App_Services.svg	App Services	App Services	64	64
+img/lib/azure2/app_services/CDN_Profiles.svg	CDN Profiles	App Services	68	40
+img/lib/azure2/app_services/Notification_Hubs.svg	Notification Hubs	App Services	67	56
+img/lib/azure2/azure_ecosystem/Applens.svg	Applens	Ecosystem	68	68
+img/lib/azure2/azure_ecosystem/Collaborative_Service.svg	Collaborative Service	Ecosystem	68	67
+img/lib/azure2/azure_ecosystem/Azure_Hybrid_Center.svg	Hybrid Center	Ecosystem	68	48
+img/lib/azure2/azure_stack/Capacity.svg	Capacity	Azure Stack	63	68
+img/lib/azure2/azure_stack/Infrastructure_Backup.svg	Infrastructure Backup	Azure Stack	60	69
+img/lib/azure2/azure_stack/Multi_Tenancy.svg	Multi Tenancy	Azure Stack	68	65
+img/lib/azure2/azure_stack/Offers.svg	Offers	Azure Stack	65	64
+img/lib/azure2/azure_stack/Plans.svg	Plans	Azure Stack	52	64
+img/lib/azure2/azure_stack/Azure_Stack.svg	Stack	Azure Stack	62	64
+img/lib/azure2/azure_stack/Updates.svg	Updates	Azure Stack	68	67
+img/lib/azure2/azure_stack/User_Subscriptions.svg	User Subscriptions	Azure Stack	68	66
+img/lib/azure2/azure_vmware_solution/AVS.svg	AVS	VMware Solution	70	56
+img/lib/azure2/blockchain/ABS_Member.svg	ABS Member	Blockchain	56	65
+img/lib/azure2/blockchain/Blockchain_Applications.svg	Blockchain Applications	Blockchain	48	68
+img/lib/azure2/blockchain/Azure_Blockchain_Service.svg	Blockchain Service	Blockchain	68	68
+img/lib/azure2/blockchain/Consortium.svg	Consortium	Blockchain	68	68
+img/lib/azure2/blockchain/Outbound_Connection.svg	Outbound Connection	Blockchain	71	64
+img/lib/azure2/blockchain/Azure_Token_Service.svg	Token Service	Blockchain	59	68
+img/lib/azure2/compute/App_Services.svg	App Services	Compute	64	64
+img/lib/azure2/compute/Application_Group.svg	Application Group	Compute	68	68
+img/lib/azure2/compute/Automanaged_VM.svg	Automanaged VM	Compute	68	62
+img/lib/azure2/compute/Availability_Sets.svg	Availability Sets	Compute	68	68
+img/lib/azure2/compute/Azure_Linux.svg	Azure Linux	Compute	66	68
+img/lib/azure2/compute/Batch_Accounts.svg	Batch Accounts	Compute	68	64
+img/lib/azure2/compute/Cloud_Services_Classic.svg	Cloud Services (Classic)	Compute	72	52
+img/lib/azure2/compute/Azure_Compute_Galleries.svg	Compute Galleries	Compute	68	68
+img/lib/azure2/compute/Container_Instances.svg	Container Instances	Compute	64	68
+img/lib/azure2/compute/Container_Services_Deprecated.svg	Container Services (deprecated)	Compute	68	60
+img/lib/azure2/compute/Disk_Encryption_Sets.svg	Disk Encryption Sets	Compute	68	68
+img/lib/azure2/compute/Disks.svg	Disks	Compute	57	56
+img/lib/azure2/compute/Disks_Snapshots.svg	Disks Snapshots	Compute	68	71
+img/lib/azure2/compute/Function_Apps.svg	Function Apps	Compute	68	60
+img/lib/azure2/compute/Host_Groups.svg	Host Groups	Compute	62	68
+img/lib/azure2/compute/Host_Pools.svg	Host Pools	Compute	68	68
+img/lib/azure2/compute/Hosts.svg	Hosts	Compute	57	68
+img/lib/azure2/compute/Image_Definitions.svg	Image Definitions	Compute	66	64
+img/lib/azure2/compute/Image_Templates.svg	Image Templates	Compute	68	60
+img/lib/azure2/compute/Image_Versions.svg	Image Versions	Compute	67	64
+img/lib/azure2/compute/Images.svg	Images	Compute	69	64
+img/lib/azure2/compute/Kubernetes_Services.svg	Kubernetes Services	Compute	68	60
+img/lib/azure2/compute/Maintenance_Configuration.svg	Maintenance Configuration	Compute	68	64
+img/lib/azure2/compute/Managed_Service_Fabric.svg	Managed Service Fabric	Compute	68	66
+img/lib/azure2/compute/Mesh_Applications.svg	Mesh Applications	Compute	68	68
+img/lib/azure2/compute/OS_Images_Classic.svg	OS Images (Classic)	Compute	69	64
+img/lib/azure2/compute/Restore_Points.svg	Restore Points	Compute	68	67
+img/lib/azure2/compute/Restore_Points_Collections.svg	Restore Points Collections	Compute	68	56
+img/lib/azure2/compute/Scheduled_Actions.svg	Scheduled Actions	Compute	68	68
+img/lib/azure2/compute/Service_Fabric_Clusters.svg	Service Fabric Clusters	Compute	67	64
+img/lib/azure2/compute/Shared_Image_Galleries.svg	Shared Image Galleries	Compute	64	64
+img/lib/azure2/compute/Azure_Spring_Cloud.svg	Spring Cloud	Compute	68	68
+img/lib/azure2/compute/Stage_Maps.svg	Stage Maps	Compute	68	68
+img/lib/azure2/compute/Virtual_Machine.svg	Virtual Machine	Compute	69	64
+img/lib/azure2/compute/Virtual_Machines_Classic.svg	Virtual Machines (Classic)	Compute	69	64
+img/lib/azure2/compute/VM_Images_Classic.svg	VM Images (Classic)	Compute	69	64
+img/lib/azure2/compute/VM_Scale_Sets.svg	VM Scale Sets	Compute	68	68
+img/lib/azure2/compute/Workspaces2.svg	Workspaces	Compute	68	68
+img/lib/azure2/compute/Workspaces.svg	Workspaces	Compute	65	56
+img/lib/azure2/containers/AKS_Network_Policy.svg	AKS Network Policy	Containers	68	62
+img/lib/azure2/containers/App_Services.svg	App Services	Containers	64	64
+img/lib/azure2/containers/Batch_Accounts.svg	Batch Accounts	Containers	68	64
+img/lib/azure2/containers/Container_Instances.svg	Container Instances	Containers	64	69
+img/lib/azure2/containers/Container_Registries.svg	Container Registries	Containers	68	61
+img/lib/azure2/containers/Azure_Container_Storage.svg	Container Storage	Containers	68	68
+img/lib/azure2/containers/Kubernetes_Hub.svg	Kubernetes Hub	Containers	68	68
+img/lib/azure2/containers/Kubernetes_Services.svg	Kubernetes Services	Containers	68	60
+img/lib/azure2/containers/Service_Fabric_Clusters.svg	Service Fabric Clusters	Containers	67	64
+img/lib/azure2/containers/Azure_Red_Hat_OpenShift.svg	Red Hat OpenShift	Containers	68	68
+img/lib/azure2/containers/Service_Groups.svg	Service Groups	Containers	68	64
+img/lib/azure2/cxp/Elixir.svg	Elixir	CXP	49	68
+img/lib/azure2/cxp/Elixir_Purple.svg	Elixir Purple	CXP	49	68
+img/lib/azure2/databases/Azure_DocumentDB.svg	Azure DocumentDB	Databases	51	68
+img/lib/azure2/databases/Azure_Managed_Redis.svg	Azure Managed Redis	Databases	68	68
+img/lib/azure2/databases/Cache_Redis.svg	Cache Redis	Databases	64	52
+img/lib/azure2/databases/Azure_Cosmos_DB.svg	Cosmos DB	Databases	64	64
+img/lib/azure2/databases/Azure_Database_MariaDB_Server.svg	Database MariaDB Server	Databases	48	64
+img/lib/azure2/databases/Azure_Database_Migration_Services.svg	Database Migration Services	Databases	64	69
+img/lib/azure2/databases/Azure_Database_MySQL_Server.svg	Database MySQL Server	Databases	48	64
+img/lib/azure2/databases/Azure_Database_PostgreSQL_Server.svg	Database PostgreSQL Server	Databases	48	64
+img/lib/azure2/databases/Azure_Database_PostgreSQL_Server_Group.svg	Database PostgreSQL Server Group	Databases	60	68
+img/lib/azure2/databases/Elastic_Job_Agents.svg	Elastic Job Agents	Databases	64	64
+img/lib/azure2/databases/Instance_Pools.svg	Instance Pools	Databases	65	64
+img/lib/azure2/databases/Managed_Database.svg	Managed Database	Databases	68	64
+img/lib/azure2/databases/Oracle_Database.svg	Oracle Database	Databases	68	68
+img/lib/azure2/databases/Azure_Purview_Accounts.svg	Purview Accounts	Databases	68	42
+img/lib/azure2/databases/Azure_SQL.svg	SQL	Databases	64	46
+img/lib/azure2/databases/SQL_Data_Warehouses.svg	SQL Data Warehouses	Databases	64	65
+img/lib/azure2/databases/SQL_Database.svg	SQL Database	Databases	48	64
+img/lib/azure2/databases/SQL_Database_Fleet_Manager.svg	SQL Database Fleet Manager	Databases	56	68
+img/lib/azure2/databases/Azure_SQL_Edge.svg	SQL Edge	Databases	68	68
+img/lib/azure2/databases/SQL_Elastic_Pools.svg	SQL Elastic Pools	Databases	68	68
+img/lib/azure2/databases/SQL_Managed_Instance.svg	SQL Managed Instance	Databases	65	64
+img/lib/azure2/databases/SQL_Server.svg	SQL Server	Databases	68	68
+img/lib/azure2/databases/SQL_Server_Registries.svg	SQL Server Registries	Databases	68	62
+img/lib/azure2/databases/Azure_SQL_Server_Stretch_Databases.svg	SQL Server Stretch Databases	Databases	64	65
+img/lib/azure2/databases/Azure_SQL_VM.svg	SQL VM	Databases	64	60
+img/lib/azure2/databases/SSIS_Lift_And_Shift_IR.svg	SSIS Lift and Shift IR	Databases	62	68
+img/lib/azure2/databases/Azure_Synapse_Analytics.svg	Synapse Analytics	Databases	60	69
+img/lib/azure2/databases/Virtual_Clusters.svg	Virtual Clusters	Databases	66	64
+img/lib/azure2/devops/API_Connections.svg	API Connections	DevOps	68	45
+img/lib/azure2/devops/Application_Insights.svg	Application Insights	DevOps	44	63
+img/lib/azure2/devops/Azure_App_Testing.svg	Azure App Testing	DevOps	68	68
+img/lib/azure2/devops/Change_Analysis.svg	Change Analysis	DevOps	68	68
+img/lib/azure2/devops/CloudTest.svg	CloudTest	DevOps	59	68
+img/lib/azure2/devops/Code_Optimization.svg	Code Optimization	DevOps	68	68
+img/lib/azure2/devops/Azure_DevOps.svg	DevOps	DevOps	64	64
+img/lib/azure2/devops/DevOps_Starter.svg	DevOps Starter	DevOps	68	64
+img/lib/azure2/devops/DevTest_Labs.svg	DevTest Labs	DevOps	66	64
+img/lib/azure2/devops/Lab_Accounts.svg	Lab Accounts	DevOps	65	68
+img/lib/azure2/devops/Lab_Services.svg	Lab Services	DevOps	66	64
+img/lib/azure2/other/Load_Testing.svg	Load Testing	DevOps	59	68
+img/lib/azure2/general/All_Resources.svg	All Resources	General	64	64
+img/lib/azure2/general/Backlog.svg	Backlog	General	68	60
+img/lib/azure2/general/Biz_Talk.svg	Biz Talk	General	69	64
+img/lib/azure2/general/Blob_Block.svg	Blob Block	General	65	52
+img/lib/azure2/general/Blob_Page.svg	Blob Page	General	65	52
+img/lib/azure2/general/Branch.svg	Branch	General	72	72
+img/lib/azure2/general/Browser.svg	Browser	General	65	52
+img/lib/azure2/general/Bug.svg	Bug	General	59	64
+img/lib/azure2/general/Builds.svg	Builds	General	64	64
+img/lib/azure2/general/Cache.svg	Cache	General	64	64
+img/lib/azure2/general/Code.svg	Code	General	64	52
+img/lib/azure2/general/Commit.svg	Commit	General	72	68
+img/lib/azure2/general/Controls.svg	Controls	General	56	69
+img/lib/azure2/general/Controls_Horizontal.svg	Controls Horizontal	General	69	56
+img/lib/azure2/general/Cost_Alerts.svg	Cost Alerts	General	67	56
+img/lib/azure2/general/Cost_Analysis.svg	Cost Analysis	General	60	70
+img/lib/azure2/general/Cost_Budgets.svg	Cost Budgets	General	67	68
+img/lib/azure2/general/Cost_Management.svg	Cost Management	General	67	60
+img/lib/azure2/general/Cost_Management_and_Billing.svg	Cost Management and Billing	General	68	68
+img/lib/azure2/general/Counter.svg	Counter	General	64	52
+img/lib/azure2/general/Cubes.svg	Cubes	General	67	68
+img/lib/azure2/general/Dashboard.svg	Dashboard	General	68	48
+img/lib/azure2/general/Dashboard2.svg	Dashboard	General	68	48
+img/lib/azure2/general/Dev_Console.svg	Dev Console	General	65	52
+img/lib/azure2/general/Download.svg	Download	General	64	67
+img/lib/azure2/general/Error.svg	Error	General	71	68
+img/lib/azure2/general/Extensions.svg	Extensions	General	65	64
+img/lib/azure2/general/File.svg	File	General	56	69
+img/lib/azure2/general/Files.svg	Files	General	64	70
+img/lib/azure2/general/Folder_Blank.svg	Folder Blank	General	69	56
+img/lib/azure2/general/Folder_Website.svg	Folder Website	General	68	56
+img/lib/azure2/general/Free_Services.svg	Free Services	General	68	63
+img/lib/azure2/general/FTP.svg	FTP	General	60	48
+img/lib/azure2/general/Gear.svg	Gear	General	64	64
+img/lib/azure2/general/Globe.svg	Globe	General	56	66
+img/lib/azure2/general/Globe_Error.svg	Globe Error	General	56	66
+img/lib/azure2/general/Globe_Success.svg	Globe Success	General	56	66
+img/lib/azure2/general/Globe_Warning.svg	Globe Warning	General	56	66
+img/lib/azure2/general/Guide.svg	Guide	General	68	68
+img/lib/azure2/general/Heart.svg	Heart	General	64	60
+img/lib/azure2/general/Help_and_Support.svg	Help and Support	General	56	69
+img/lib/azure2/general/Image.svg	Image	General	64	44
+img/lib/azure2/general/Information.svg	Information	General	64	64
+img/lib/azure2/general/Input_Output.svg	Input Output	General	64	55
+img/lib/azure2/general/Journey_Hub.svg	Journey Hub	General	60	63
+img/lib/azure2/general/Launch_Portal.svg	Launch Portal	General	68	67
+img/lib/azure2/general/Learn.svg	Learn	General	48	70
+img/lib/azure2/general/Load_Test.svg	Load Test	General	68	66
+img/lib/azure2/general/Location.svg	Location	General	40	71
+img/lib/azure2/general/Log_Streaming.svg	Log Streaming	General	56	67
+img/lib/azure2/general/Management_Groups.svg	Management Groups	General	66	64
+img/lib/azure2/general/Management_Portal.svg	Management Portal	General	60	48
+img/lib/azure2/general/Marketplace.svg	Marketplace	General	56	64
+img/lib/azure2/other/Marketplace_Management.svg	Marketplace Management	General	58	68
+img/lib/azure2/general/Media.svg	Media	General	68	68
+img/lib/azure2/general/Media_File.svg	Media File	General	52	64
+img/lib/azure2/general/Mobile.svg	Mobile	General	40	67
+img/lib/azure2/general/Mobile_Engagement.svg	Mobile Engagement	General	40	67
+img/lib/azure2/general/Module.svg	Module	General	64	64
+img/lib/azure2/general/Power.svg	Power	General	44	68
+img/lib/azure2/general/Power_Up.svg	Power Up	General	68	68
+img/lib/azure2/general/Powershell.svg	Powershell	General	65	52
+img/lib/azure2/general/Preview.svg	Preview	General	44	64
+img/lib/azure2/general/Preview_Features.svg	Preview Features	General	68	68
+img/lib/azure2/general/Process_Explorer.svg	Process Explorer	General	70	68
+img/lib/azure2/general/Production_Ready_Database.svg	Production Ready Database	General	48	64
+img/lib/azure2/general/Quickstart_Center.svg	Quickstart Center	General	68	68
+img/lib/azure2/general/Recent.svg	Recent	General	68	68
+img/lib/azure2/general/Region_Management.svg	Region Management	General	59	68
+img/lib/azure2/general/Reservations.svg	Reservations	General	68	68
+img/lib/azure2/general/Resource_Explorer.svg	Resource Explorer	General	68	56
+img/lib/azure2/general/Resource_Group_List.svg	Resource Group List	General	68	67
+img/lib/azure2/general/Resource_Groups.svg	Resource Groups	General	68	64
+img/lib/azure2/general/Resource_Linked.svg	Resource Linked	General	72	72
+img/lib/azure2/general/Scale.svg	Scale	General	60	60
+img/lib/azure2/general/Scheduler.svg	Scheduler	General	68	68
+img/lib/azure2/general/Search.svg	Search	General	64	65
+img/lib/azure2/general/Search_Grid.svg	Search Grid	General	68	67
+img/lib/azure2/general/Server_Farm.svg	Server Farm	General	64	64
+img/lib/azure2/general/Service_Bus.svg	Service Bus	General	70	60
+img/lib/azure2/general/Service_Health.svg	Service Health	General	68	64
+img/lib/azure2/general/SSD.svg	SSD	General	66	60
+img/lib/azure2/general/Storage_Azure_Files.svg	Storage Azure Files	General	64	52
+img/lib/azure2/general/Storage_Container.svg	Storage Container	General	64	52
+img/lib/azure2/general/Storage_Queue.svg	Storage Queue	General	64	52
+img/lib/azure2/general/Subscriptions.svg	Subscriptions	General	44	71
+img/lib/azure2/general/Table.svg	Table	General	64	52
+img/lib/azure2/general/Tag.svg	Tag	General	68	67
+img/lib/azure2/general/Tags.svg	Tags	General	60	65
+img/lib/azure2/general/Templates.svg	Templates	General	56	68
+img/lib/azure2/general/TFS_VC_Repository.svg	TFS VC Repository	General	68	68
+img/lib/azure2/general/Toolbox.svg	Toolbox	General	64	56
+img/lib/azure2/general/Troubleshoot.svg	Troubleshoot	General	66	68
+img/lib/azure2/general/Versions.svg	Versions	General	62	60
+img/lib/azure2/general/Web_Slots.svg	Web Slots	General	58	64
+img/lib/azure2/general/Web_Test.svg	Web Test	General	72	72
+img/lib/azure2/general/Website_Power.svg	Website Power	General	68	68
+img/lib/azure2/general/Website_Staging.svg	Website Staging	General	64	70
+img/lib/azure2/general/Workbooks.svg	Workbooks	General	60	65
+img/lib/azure2/general/Workflow.svg	Workflow	General	68	70
+img/lib/azure2/hybrid_multicloud/AI_at_Edge.svg	AI at Edge	Hybrid and Multicloud	68	68
+img/lib/azure2/hybrid_multicloud/Azure_Local.svg	Azure Local	Hybrid and Multicloud	68	67
+img/lib/azure2/hybrid_multicloud/Azure_Operator_5G_Core.svg	Azure Operator 5G Core	Hybrid and Multicloud	68	45
+img/lib/azure2/hybrid_multicloud/Azure_Operator_Insights.svg	Azure Operator Insights	Hybrid and Multicloud	68	68
+img/lib/azure2/hybrid_multicloud/Azure_Operator_Nexus.svg	Azure Operator Nexus	Hybrid and Multicloud	68	68
+img/lib/azure2/hybrid_multicloud/Azure_Operator_Service_Manager.svg	Azure Operator Service Manager	Hybrid and Multicloud	68	68
+img/lib/azure2/hybrid_multicloud/Azure_Programmable_Connectivity.svg	Azure Programmable Connectivity	Hybrid and Multicloud	68	68
+img/lib/azure2/hybrid_multicloud/Edge_Storage_Accelerator.svg	Edge Storage Accelerator	Hybrid and Multicloud	68	68
+img/lib/azure2/hybrid_multicloud/Workload_Orchestration.svg	Workload Orchestration	Hybrid and Multicloud	68	66
+img/lib/azure2/identity/AAD_Licenses.svg	AAD Licenses	Identity	66	68
+img/lib/azure2/identity/Azure_Active_Directory.svg	Active Directory	Identity	70	64
+img/lib/azure2/identity/Active_Directory_Connect_Health.svg	Active Directory Connect Health	Identity	69	64
+img/lib/azure2/identity/Active_Directory_Connect_Health2.svg	Active Directory Connect Health	Identity	68	60
+img/lib/azure2/identity/Azure_AD_B2C.svg	AD B2C	Identity	69	64
+img/lib/azure2/identity/Azure_AD_Domain_Services.svg	AD Domain Services	Identity	70	64
+img/lib/azure2/identity/Azure_AD_Identity_Protection.svg	AD Identity Protection	Identity	68	62
+img/lib/azure2/identity/Azure_AD_Privilege_Identity_Management.svg	AD Privilege Identity Management	Identity	68	68
+img/lib/azure2/intune/Azure_AD_Roles_and_Administrators.svg	AD Roles and Administrators	Identity	68	68
+img/lib/azure2/identity/Administrative_Units.svg	Administrative Units	Identity	68	68
+img/lib/azure2/other/API_Proxy.svg	API Proxy	Identity	68	68
+img/lib/azure2/identity/App_Registrations.svg	App Registrations	Identity	63	64
+img/lib/azure2/identity/Azure_AD_B2C2.svg	Azure AD B2C	Identity	68	60
+img/lib/azure2/identity/Custom_Azure_AD_Roles.svg	Custom Azure AD Roles	Identity	68	68
+img/lib/azure2/identity/Enterprise_Applications.svg	Enterprise Applications	Identity	64	64
+img/lib/azure2/identity/Entra_Connect.svg	Entra Connect	Identity	68	64
+img/lib/azure2/identity/Entra_Domain_Services.svg	Entra Domain Services	Identity	68	68
+img/lib/azure2/identity/Entra_Global_Secure_Access.svg	Entra Global Secure Access	Identity	68	68
+img/lib/azure2/identity/Entra_ID_Protection.svg	Entra ID Protection	Identity	68	60
+img/lib/azure2/identity/Entra_Internet_Access.svg	Entra Internet Access	Identity	68	68
+img/lib/azure2/identity/Entra_Managed_Identities.svg	Entra Managed Identities	Identity	68	60
+img/lib/azure2/identity/Entra_Private_Access.svg	Entra Private Access	Identity	68	68
+img/lib/azure2/identity/Entra_Privileged_Identity_Management.svg	Entra Privileged Identity Management	Identity	68	68
+img/lib/azure2/identity/Entra_Verified_ID.svg	Entra Verified ID	Identity	68	60
+img/lib/azure2/identity/External_ID.svg	External ID	Identity	68	68
+img/lib/azure2/identity/External_Identities.svg	External Identities	Identity	62	68
+img/lib/azure2/identity/Groups.svg	Groups	Identity	68	56
+img/lib/azure2/identity/Identity_Governance.svg	Identity Governance	Identity	64	64
+img/lib/azure2/identity/Azure_Information_Protection.svg	Information Protection	Identity	51	68
+img/lib/azure2/identity/Managed_Identities.svg	Managed Identities	Identity	68	66
+img/lib/azure2/identity/Multi_Factor_Authentication.svg	Multi-Factor Authentication	Identity	68	68
+img/lib/azure2/identity/PIM.svg	PIM	Identity	60	68
+img/lib/azure2/identity/Security.svg	Security	Identity	57	68
+img/lib/azure2/identity/Tenant_Properties.svg	Tenant Properties	Identity	68	48
+img/lib/azure2/identity/User_Settings.svg	User Settings	Identity	68	57
+img/lib/azure2/identity/Users.svg	Users	Identity	64	70
+img/lib/azure2/identity/Verifiable_Credentials.svg	Verifiable Credentials	Identity	68	68
+img/lib/azure2/identity/Verification_As_A_Service.svg	Verification As A Service	Identity	68	68
+img/lib/azure2/integration/AI_Gateway.svg	AI Gateway	Integration	68	68
+img/lib/azure2/integration/Azure_API_for_FHIR.svg	API for FHIR	Integration	68	65
+img/lib/azure2/integration/API_Management_Services.svg	API Management Services	Integration	65	60
+img/lib/azure2/integration/App_Configuration.svg	App Configuration	Integration	64	68
+img/lib/azure2/integration/Azure_Data_Catalog.svg	Data Catalog	Integration	60	67
+img/lib/azure2/storage/Azure_Stack_Edge.svg	Databox Gateway	Integration	68	48
+img/lib/azure2/integration/Event_Grid_Domains.svg	Event Grid Domains	Integration	67	60
+img/lib/azure2/integration/Event_Grid_Subscriptions.svg	Event Grid Subscriptions	Integration	67	60
+img/lib/azure2/integration/Event_Grid_Topics.svg	Event Grid Topics	Integration	67	60
+img/lib/azure2/integration/Integration_Accounts.svg	Integration Accounts	Integration	64	64
+img/lib/azure2/integration/Integration_Environments.svg	Integration Environments	Integration	64	68
+img/lib/azure2/integration/Integration_Service_Environments.svg	Integration Service Environments	Integration	68	68
+img/lib/azure2/integration/Logic_Apps.svg	Logic Apps	Integration	67	52
+img/lib/azure2/internet_of_things/Logic_Apps.svg	Logic Apps	Integration	68	68
+img/lib/azure2/integration/Logic_Apps_Custom_Connector.svg	Logic Apps Custom Connector	Integration	68	68
+img/lib/azure2/integration/Logic_Apps_Template.svg	Logic Apps Template	Integration	68	68
+img/lib/azure2/integration/Partner_Namespace.svg	Partner Namespace	Integration	68	61
+img/lib/azure2/integration/Partner_Registration.svg	Partner Registration	Integration	68	63
+img/lib/azure2/integration/Partner_Topic.svg	Partner Topic	Integration	68	61
+img/lib/azure2/integration/Azure_PubSub.svg	PubSub	Integration	68	68
+img/lib/azure2/integration/Relays.svg	Relays	Integration	67	60
+img/lib/azure2/integration/SendGrid_Accounts.svg	SendGrid Accounts	Integration	67	68
+img/lib/azure2/integration/Service_Bus.svg	Service Bus	Integration	68	60
+img/lib/azure2/integration/Software_as_a_Service.svg	Software as a Service	Integration	64	53
+img/lib/azure2/integration/SQL_Data_Warehouses.svg	SQL Data Warehouses	Integration	64	65
+img/lib/azure2/storage/Data_Box_Edge.svg	Stack Edge	Integration	68	49
+img/lib/azure2/storage/StorSimple_Device_Managers.svg	StorSimple Device Managers	Integration	70	64
+img/lib/azure2/integration/System_Topic.svg	System Topic	Integration	68	60
+img/lib/azure2/intune/Client_Apps.svg	Client Apps	Intune	68	68
+img/lib/azure2/intune/Device_Compliance.svg	Device Compliance	Intune	62	68
+img/lib/azure2/intune/Device_Configuration.svg	Device Configuration	Intune	62	68
+img/lib/azure2/intune/Device_Enrollment.svg	Device Enrollment	Intune	68	60
+img/lib/azure2/intune/Device_Security_Apple.svg	Device Security Apple	Intune	68	69
+img/lib/azure2/intune/Device_Security_Google.svg	Device Security Google	Intune	68	69
+img/lib/azure2/intune/Device_Security_Windows.svg	Device Security Windows	Intune	68	68
+img/lib/azure2/intune/Devices.svg	Devices	Intune	68	60
+img/lib/azure2/intune/eBooks.svg	eBooks	Intune	68	60
+img/lib/azure2/intune/Engage_Center_Connect.svg	Engage Center Connect	Intune	68	54
+img/lib/azure2/intune/Exchange_Access.svg	Exchange Access	Intune	56	68
+img/lib/azure2/intune/Intune.svg	Intune	Intune	68	62
+img/lib/azure2/intune/Intune_For_Education.svg	Intune for Education	Intune	68	62
+img/lib/azure2/intune/Mindaro.svg	Mindaro	Intune	67	68
+img/lib/azure2/intune/Security_Baselines.svg	Security Baselines	Intune	68	68
+img/lib/azure2/intune/Software_Updates.svg	Software Updates	Intune	68	60
+img/lib/azure2/intune/Tenant_Status.svg	Tenant Status	Intune	64	68
+img/lib/azure2/iot/Device_Provisioning_Services.svg	Device Provisioning Services	IoT	64	66
+img/lib/azure2/iot/Digital_Twins.svg	Digital Twins	IoT	68	68
+img/lib/azure2/iot/Event_Hubs.svg	Event Hubs	IoT	67	60
+img/lib/azure2/iot/Function_Apps.svg	Function Apps	IoT	68	60
+img/lib/azure2/iot/Hybrid_Connectivity_Hub.svg	Hybrid Connectivity Hub	IoT	68	68
+img/lib/azure2/iot/Industrial_IoT.svg	Industrial IoT	IoT	63	68
+img/lib/azure2/iot/IoT_Central_Applications.svg	IoT Central Applications	IoT	60	69
+img/lib/azure2/iot/IoT_Edge.svg	IoT Edge	IoT	68	68
+img/lib/azure2/iot/IoT_Hub.svg	IoT Hub	IoT	64	64
+img/lib/azure2/iot/Azure_IoT_Operations.svg	IoT Operations	IoT	68	64
+img/lib/azure2/iot/Logic_Apps.svg	Logic Apps	IoT	67	52
+img/lib/azure2/iot/Azure_Maps_Accounts.svg	Maps Accounts	IoT	68	68
+img/lib/azure2/iot/Notification_Hubs.svg	Notification Hubs	IoT	67	56
+img/lib/azure2/iot/Azure_Stack_HCI_Sizer.svg	Stack HCI Sizer	IoT	68	68
+img/lib/azure2/iot/Stack_HCI_Premium.svg	Stack HCI Premium	IoT	68	68
+img/lib/azure2/iot/Stream_Analytics_Jobs.svg	Stream Analytics Jobs	IoT	68	58
+img/lib/azure2/iot/Time_Series_Data_Sets.svg	Time Series Data Sets	IoT	51	68
+img/lib/azure2/internet_of_things/Time_Series_Insights_Access_Policies.svg	Time Series Insights Access Policies	IoT	42	68
+img/lib/azure2/iot/Time_Series_Insights_Environments.svg	Time Series Insights Environments	IoT	67	68
+img/lib/azure2/iot/Time_Series_Insights_Event_Sources.svg	Time Series Insights Event Sources	IoT	67	68
+img/lib/azure2/iot/Windows10_Core_Services.svg	Windows10 Core Services	IoT	68	68
+img/lib/azure2/management_governance/Activity_Log.svg	Activity Log	Management and Governance	56	67
+img/lib/azure2/management_governance/Advisor.svg	Advisor	Management and Governance	66	64
+img/lib/azure2/management_governance/Alerts.svg	Alerts	Management and Governance	67	56
+img/lib/azure2/management_governance/Application_Insights.svg	Application Insights	Management and Governance	44	63
+img/lib/azure2/management_governance/Azure_Arc.svg	Arc	Management and Governance	69	52
+img/lib/azure2/management_governance/Arc_Machines.svg	Arc Machines	Management and Governance	65	68
+img/lib/azure2/management_governance/Automation_Accounts.svg	Automation Accounts	Management and Governance	68	68
+img/lib/azure2/management_governance/Blueprints.svg	Blueprints	Management and Governance	65	64
+img/lib/azure2/management_governance/Compliance.svg	Compliance	Management and Governance	52	64
+img/lib/azure2/management_governance/Cost_Management_and_Billing.svg	Cost Management and Billing	Management and Governance	68	68
+img/lib/azure2/management_governance/Customer_Lockbox_for_MS_Azure.svg	Customer Lockbox for MS Azure	Management and Governance	68	66
+img/lib/azure2/management_governance/Diagnostics_Settings.svg	Diagnostics Settings	Management and Governance	56	67
+img/lib/azure2/management_governance/Education.svg	Education	Management and Governance	67	52
+img/lib/azure2/other/Intune_Trends.svg	Intune Trends	Management and Governance	57	68
+img/lib/azure2/management_governance/Landing_Zone.svg	Landing Zone	Management and Governance	68	68
+img/lib/azure2/management_governance/Azure_Lighthouse.svg	Lighthouse	Management and Governance	59	68
+img/lib/azure2/management_governance/Log_Analytics_Workspaces.svg	Log Analytics Workspaces	Management and Governance	64	64
+img/lib/azure2/management_governance/MachinesAzureArc.svg	MachinesAzureArc	Management and Governance	44	68
+img/lib/azure2/management_governance/Managed_Applications_Center.svg	Managed Applications Center	Management and Governance	68	54
+img/lib/azure2/management_governance/Managed_Desktop.svg	Managed Desktop	Management and Governance	68	63
+img/lib/azure2/management_governance/Metrics.svg	Metrics	Management and Governance	60	65
+img/lib/azure2/management_governance/Monitor.svg	Monitor	Management and Governance	64	64
+img/lib/azure2/management_governance/My_Customers.svg	My Customers	Management and Governance	69	56
+img/lib/azure2/management_governance/Operation_Log_Classic.svg	Operation Log (Classic)	Management and Governance	56	67
+img/lib/azure2/management_governance/Policy.svg	Policy	Management and Governance	60	64
+img/lib/azure2/management_governance/Recovery_Services_Vaults.svg	Recovery Services Vaults	Management and Governance	69	60
+img/lib/azure2/management_governance/Resource_Graph_Explorer.svg	Resource Graph Explorer	Management and Governance	67	64
+img/lib/azure2/management_governance/Resources_Provider.svg	Resources Provider	Management and Governance	60	68
+img/lib/azure2/management_governance/Scheduler_Job_Collections.svg	Scheduler Job Collections	Management and Governance	68	64
+img/lib/azure2/management_governance/Service_Catalog_MAD.svg	Service Catalog MAD	Management and Governance	56	68
+img/lib/azure2/management_governance/Service_Group_Relationships.svg	Service Group Relationships	Management and Governance	61	68
+img/lib/azure2/management_governance/Service_Providers.svg	Service Providers	Management and Governance	66	68
+img/lib/azure2/management_governance/solutions.svg	Solutions	Management and Governance	64	64
+img/lib/azure2/management_governance/Universal_Print.svg	Universal Print	Management and Governance	68	58
+img/lib/azure2/management_governance/User_Privacy.svg	User Privacy	Management and Governance	64	68
+img/lib/azure2/menu/Keys.svg	Keys	Menu	64	68
+img/lib/azure2/migrate/Cost_Management_and_Billing.svg	Cost Management and Billing	Migrate	68	68
+img/lib/azure2/migrate/Data_Box.svg	Data Box	Migrate	71	68
+img/lib/azure2/migrate/Data_Box_Edge.svg	Data Box Edge	Migrate	67	48
+img/lib/azure2/migrate/Azure_Migrate.svg	Migrate	Migrate	72	44
+img/lib/azure2/migrate/Recovery_Services_Vaults.svg	Recovery Services Vaults	Migrate	69	60
+img/lib/azure2/mixed_reality/Remote_Rendering.svg	Remote Rendering	Mixed Reality	68	48
+img/lib/azure2/mixed_reality/Spatial_Anchor_Accounts.svg	Spatial Anchor Accounts	Mixed Reality	67	68
+img/lib/azure2/networking/Network_Watcher.svg	Network Watcher	Monitor	68	68
+img/lib/azure2/monitor/SAP_Azure_Monitor.svg	SAP Azure Monitor	Monitor	70	56
+img/lib/azure2/networking/Azure_Access_Point.svg	Access Point	Networking	68	67
+img/lib/azure2/networking/Application_Gateway_Containers.svg	Application Gateway Containers	Networking	68	64
+img/lib/azure2/networking/Application_Gateways.svg	Application Gateways	Networking	64	64
+img/lib/azure2/networking/ATM_Multistack.svg	ATM Multistack	Networking	68	68
+img/lib/azure2/networking/Bastions.svg	Bastions	Networking	58	68
+img/lib/azure2/networking/CDN_Profiles.svg	CDN Profiles	Networking	68	40
+img/lib/azure2/networking/Azure_Communications_Gateway.svg	Communications Gateway	Networking	68	68
+img/lib/azure2/other/Connected_Cache.svg	Connected Cache	Networking	68	56
+img/lib/azure2/networking/Connections.svg	Connections	Networking	68	68
+img/lib/azure2/networking/DDoS_Custom_Policy.svg	DDoS Custom Policy	Networking	68	66
+img/lib/azure2/networking/DDoS_Protection_Plans.svg	DDoS Protection Plans	Networking	56	68
+img/lib/azure2/networking/DNS_Multistack.svg	DNS Multistack	Networking	68	68
+img/lib/azure2/networking/DNS_Private_Resolver.svg	DNS Private Resolver	Networking	68	60
+img/lib/azure2/networking/DNS_Security_Policy.svg	DNS Security Policy	Networking	68	68
+img/lib/azure2/networking/DNS_Zones.svg	DNS Zones	Networking	64	64
+img/lib/azure2/networking/Edge_Actions.svg	Edge Actions	Networking	68	54
+img/lib/azure2/networking/ExpressRoute_Circuits.svg	ExpressRoute Circuits	Networking	70	64
+img/lib/azure2/networking/Azure_Firewall_Manager.svg	Firewall Manager	Networking	70	60
+img/lib/azure2/networking/Azure_Firewall_Policy.svg	Firewall Policy	Networking	68	49
+img/lib/azure2/networking/Firewalls.svg	Firewalls	Networking	71	60
+img/lib/azure2/networking/Front_Doors.svg	Front Doors	Networking	68	60
+img/lib/azure2/networking/IP_Address_Manager.svg	IP Address Manager	Networking	68	60
+img/lib/azure2/networking/IP_Groups.svg	IP Groups	Networking	67	52
+img/lib/azure2/networking/Load_Balancer_Hub.svg	Load Balancer Hub	Networking	54	68
+img/lib/azure2/networking/Load_Balancer_Hub2.svg	Load Balancer Hub	Networking	68	68
+img/lib/azure2/networking/Load_Balancers.svg	Load Balancers	Networking	72	72
+img/lib/azure2/networking/Local_Network_Gateways.svg	Local Network Gateways	Networking	68	68
+img/lib/azure2/networking/NAT.svg	NAT	Networking	68	68
+img/lib/azure2/networking/Network_Foundation_Hub.svg	Network Foundation Hub	Networking	68	68
+img/lib/azure2/networking/Network_Interfaces.svg	Network Interfaces	Networking	68	60
+img/lib/azure2/networking/Network_Security_Groups.svg	Network Security Groups	Networking	56	68
+img/lib/azure2/networking/Network_Security_Hub.svg	Network Security Hub	Networking	63	68
+img/lib/azure2/networking/On_Premises_Data_Gateways.svg	On Premises Data Gateways	Networking	68	65
+img/lib/azure2/networking/Private_Endpoint.svg	Private Endpoint	Networking	72	66
+img/lib/azure2/networking/Private_Link.svg	Private Link	Networking	72	66
+img/lib/azure2/networking/Private_Link_Service.svg	Private Link Service	Networking	69	40
+img/lib/azure2/networking/Proximity_Placement_Groups.svg	Proximity Placement Groups	Networking	72	68
+img/lib/azure2/networking/Public_IP_Addresses.svg	Public IP Addresses	Networking	65	52
+img/lib/azure2/networking/Public_IP_Addresses_Classic.svg	Public IP Addresses (Classic)	Networking	64	52
+img/lib/azure2/networking/Public_IP_Prefixes.svg	Public IP Prefixes	Networking	72	56
+img/lib/azure2/networking/Reserved_IP_Addresses_Classic.svg	Reserved IP Addresses (Classic)	Networking	68	55
+img/lib/azure2/networking/Resource_Management_Private_Link.svg	Resource Management Private Link	Networking	68	66
+img/lib/azure2/networking/Route_Filters.svg	Route Filters	Networking	71	44
+img/lib/azure2/networking/Route_Tables.svg	Route Tables	Networking	64	62
+img/lib/azure2/networking/Service_Endpoint_Policies.svg	Service Endpoint Policies	Networking	62	64
+img/lib/azure2/networking/Spot_VM.svg	Spot VM	Networking	68	63
+img/lib/azure2/networking/Spot_VMSS.svg	Spot VMSS	Networking	68	64
+img/lib/azure2/networking/Subnet.svg	Subnet	Networking	68	41
+img/lib/azure2/networking/Traffic_Manager_Profiles.svg	Traffic Manager Profiles	Networking	68	68
+img/lib/azure2/networking/Virtual_Network_Gateways.svg	Virtual Network Gateways	Networking	52	69
+img/lib/azure2/networking/Virtual_Networks.svg	Virtual Networks	Networking	67	40
+img/lib/azure2/networking/Virtual_Networks_Classic.svg	Virtual Networks (Classic)	Networking	67	40
+img/lib/azure2/networking/Virtual_Router.svg	Virtual Router	Networking	68	68
+img/lib/azure2/networking/Virtual_WAN_Hub.svg	Virtual WAN Hub	Networking	65	64
+img/lib/azure2/networking/Virtual_WANs.svg	Virtual WANs	Networking	65	64
+img/lib/azure2/networking/VNet_Appliance.svg	VNet Appliance	Networking	68	68
+img/lib/azure2/networking/VPN_Client_Windows.svg	VPN Client Windows	Networking	59	68
+img/lib/azure2/networking/Web_Application_Firewall_Policies_WAF.svg	Web Application Firewall Policies (WAF)	Networking	68	68
+img/lib/azure2/other/Azure_A.svg	A	Other	68	64
+img/lib/azure2/other/ACS_Solutions_Builder.svg	ACS Solutions Builder	Other	68	52
+img/lib/azure2/other/AKS_Automatic.svg	AKS Automatic	Other	68	68
+img/lib/azure2/other/AKS_Istio.svg	AKS Istio	Other	68	68
+img/lib/azure2/other/App_Compliance_Automation.svg	App Compliance Automation	Other	68	49
+img/lib/azure2/other/App_Space_Component.svg	App Space Compoment	Other	57	68
+img/lib/azure2/other/Aquila.svg	Aquila	Other	68	67
+img/lib/azure2/other/Arc_Data_Services.svg	Arc Data Services	Other	65	68
+img/lib/azure2/other/Arc_Kubernetes.svg	Arc Kubernetes	Other	68	68
+img/lib/azure2/other/Arc_PostgreSQL.svg	Arc PostgreSQL	Other	65	68
+img/lib/azure2/other/Arc_SQL_Managed_Instance.svg	Arc SQL Managed Instance	Other	65	68
+img/lib/azure2/other/Arc_SQL_Server.svg	Arc SQL Server	Other	65	68
+img/lib/azure2/other/AVS_VM.svg	AVS VM	Other	68	63
+img/lib/azure2/other/Azure_Enclaves.svg	Azure Enclaves	Other	61	68
+img/lib/azure2/other/AzureAttestation.svg	AzureAttestation	Other	56	68
+img/lib/azure2/other/Azurite.svg	Azurite	Other	68	66
+img/lib/azure2/other/Azure_Backup_Center.svg	Backup Center	Other	68	62
+img/lib/azure2/other/Backup_Vault.svg	Backup Vault	Other	68	58
+img/lib/azure2/other/Bare_Metal_Infrastructure.svg	Bare Metal Infrastructure	Other	68	64
+img/lib/azure2/other/Breeze.svg	Breeze	Other	68	68
+img/lib/azure2/other/Business_Process_Tracking.svg	Business Process Tracking	Other	49	68
+img/lib/azure2/other/Azure_Center_for_SAP.svg	Center for SAP	Other	68	68
+img/lib/azure2/other/Central_Service_Instance_for_SAP.svg	Central Service Instance for SAP	Other	68	36
+img/lib/azure2/other/Ceres.svg	Ceres	Other	59	68
+img/lib/azure2/other/Azure_Chaos_Studio.svg	Chaos Studio	Other	68	68
+img/lib/azure2/other/Cloud_Services_(extended_support).svg	Cloud Services (extended support)	Other	68	58
+img/lib/azure2/other/Azure_Cloud_Shell.svg	Cloud Shell	Other	68	47
+img/lib/azure2/other/Azure_Communication_Services.svg	Communication Services	Other	68	50
+img/lib/azure2/other/Compliance_Center.svg	Compliance Center	Other	68	68
+img/lib/azure2/other/Compute_Fleet.svg	Compute Fleet	Other	68	68
+img/lib/azure2/other/Confidential_Ledger.svg	Confidential_Ledger	Other	68	68
+img/lib/azure2/other/Azure_Consumption_Commitment.svg	Consumption Commitment	Other	67	68
+img/lib/azure2/other/Container_App_Environments.svg	Container App Environments	Other	68	68
+img/lib/azure2/other/Connected_Vehicle_Platform.svg	Connected Vehicle Platform	Other	68	52
+img/lib/azure2/other/Cost_Export.svg	Cost Export	Other	68	53
+img/lib/azure2/other/Custom_IP_Prefix.svg	Custom IP Prefix	Other	68	68
+img/lib/azure2/other/Dashboard_Hub.svg	Dashboard Hub	Other	68	52
+img/lib/azure2/other/Data_Collection_Rules.svg	Data Collection Rules	Other	67	68
+img/lib/azure2/other/Azure_Data_Sharing.svg	Data Sharing	Other	68	48
+img/lib/azure2/other/Azure_Data_Transfer.svg	Data Transfer	Other	68	58
+img/lib/azure2/other/Database_Instance_for_SAP.svg	Database Instance for SAP	Other	68	65
+img/lib/azure2/other/Dedicated_HSM.svg	Dedicated HSM	Other	68	62
+img/lib/azure2/other/Defender_CM_Local_Manager.svg	Defender CM Local Manager	Other	68	68
+img/lib/azure2/other/Defender_DCS_Controller.svg	Defender DCS Controller	Other	68	62
+img/lib/azure2/other/Defender_Distributer_Control_System.svg	Defender Distributer Control System	Other	68	68
+img/lib/azure2/other/Defender_Engineering_Station.svg	Defender Engineering Station	Other	68	63
+img/lib/azure2/other/Defender_External_Management.svg	Defender External Management	Other	66	68
+img/lib/azure2/other/Defender_Freezer_Monitor.svg	Defender Freezer Monitor	Other	48	68
+img/lib/azure2/other/Defender_Historian.svg	Defender Historian	Other	68	67
+img/lib/azure2/other/Defender_HMI.svg	Defender HMI	Other	68	53
+img/lib/azure2/other/Defender_Industrial_Packaging_System.svg	Defender Industrial Packaging System	Other	68	68
+img/lib/azure2/other/Defender_Industrial_Printer.svg	Defender Industrial Printer	Other	68	68
+img/lib/azure2/other/Defender_Industrial_Scale_System.svg	Defender Industrial Scale System	Other	68	68
+img/lib/azure2/other/Defender_Industrial_Robot.svg	Defender Industrial Robot	Other	51	68
+img/lib/azure2/other/Defender_Marquee.svg	Defender Marquee	Other	68	41
+img/lib/azure2/other/Defender_Meter.svg	Defender Meter	Other	68	68
+img/lib/azure2/other/Defender_PLC.svg	Defender PLC	Other	68	68
+img/lib/azure2/other/Defender_Pneumatic_Device.svg	Defender Pneumatic Device	Other	68	56
+img/lib/azure2/other/Defender_Programable_Board.svg	Defender Programable Board	Other	68	68
+img/lib/azure2/other/Defender_Relay.svg	Defender Relay	Other	68	27
+img/lib/azure2/other/Defender_Robot_Controller.svg	Defender Robot Controller	Other	66	68
+img/lib/azure2/other/Defender_RTU.svg	Defender RTU	Other	68	60
+img/lib/azure2/other/Defender_Sensor.svg	Defender Sensor	Other	68	50
+img/lib/azure2/other/Defender_Slot.svg	Defender Slot	Other	68	68
+img/lib/azure2/other/Defender_Web_Guiding_System.svg	Defender Web Guiding System	Other	68	24
+img/lib/azure2/other/Azure_Deployment_Environments.svg	Deployment Environments	Other	68	65
+img/lib/azure2/other/Detonation.svg	Detonation	Other	62	64
+img/lib/azure2/other/Device_Update_IoT_Hub.svg	Device Update IoT Hub	Other	60	68
+img/lib/azure2/other/Azure_Dev_Tunnels.svg	Dev Tunnels	Other	68	68
+img/lib/azure2/other/Disconnected_Operations.svg	Disconnected Operations	Other	68	63
+img/lib/azure2/other/Disk_Pool.svg	Disk Pool	Other	68	66
+img/lib/azure2/other/Azure_Edge_Hardware_Center.svg	Edge Hardware Center	Other	68	68
+img/lib/azure2/other/Edge_Management.svg	Edge Management	Other	66	68
+img/lib/azure2/other/Elastic_SAN.svg	Elastic SAN	Other	68	68
+img/lib/azure2/other/Entra_Connect_Sync.svg	Entra Connect Sync	Other	68	68
+img/lib/azure2/other/Entra_Identity.svg	Entra Identity	Other	68	60
+img/lib/azure2/other/Exchange_On_Premises_Access.svg	Exchange On Premises Access	Other	40	68
+img/lib/azure2/other/Express_Route_Traffic_Collector.svg	Express Route Traffic Collector	Other	58	68
+img/lib/azure2/other/ExpressRoute_Direct.svg	ExpressRoute Direct	Other	68	60
+img/lib/azure2/other/FHIR_Service.svg	FHIR Service	Other	68	59
+img/lib/azure2/other/Fiji.svg	Fiji	Other	54	68
+img/lib/azure2/other/Grafana.svg	Grafana	Other	68	53
+img/lib/azure2/other/HDI_AKS_Cluster.svg	HDI AKS Cluster	Other	60	68
+img/lib/azure2/other/Azure_HPC_Workbench.svg	HPC Workbench	Other	56	68
+img/lib/azure2/other/IcM_Troubleshooting.svg	IcM Troubleshooting	Other	68	68
+img/lib/azure2/other/Image_Definition.svg	Image Definition	Other	68	64
+img/lib/azure2/other/Image_Version.svg	Image Version	Other	68	68
+img/lib/azure2/other/Instance_Pools.svg	Instance Pools	Other	65	64
+img/lib/azure2/other/Internet_Analyzer_Profiles.svg	Internet Analyzer Profiles	Other	68	64
+img/lib/azure2/other/Kubernetes_Fleet_Manager.svg	Kubernetes Fleet Manager	Other	68	68
+img/lib/azure2/other/Azure_Load_Testing.svg	Load Testing	Other	68	65
+img/lib/azure2/other/Local_Network_Gateways.svg	Local Network Gateways	Other	68	68
+img/lib/azure2/other/Log_Analytics_Query_Pack.svg	Log Analytics Query Pack	Other	68	68
+img/lib/azure2/other/Managed_DevOps_Pools.svg	Managed DevOps Pools	Other	68	68
+img/lib/azure2/other/Managed_File_Shares.svg	Managed File Shares	Other	68	68
+img/lib/azure2/other/Managed_Instance_Apache_Cassandra.svg	Managed Instance Apache Cassandra	Other	68	68
+img/lib/azure2/other/MedTech_Service.svg	MedTech Service	Other	68	61
+img/lib/azure2/other/Microsoft_Discovery.svg	Microsoft Discovery	Other	68	66
+img/lib/azure2/other/Mission_Landing_Zone.svg	Mission Landing Zone	Other	68	64
+img/lib/azure2/other/Modular_Data_Center.svg	Modular Data Center	Other	68	68
+img/lib/azure2/other/Azure_Monitor_Dashboard.svg	Monitor Dashboard	Other	68	63
+img/lib/azure2/other/Monitor_Health_Models.svg	Monitor Health Models	Other	68	68
+img/lib/azure2/other/Azure_Monitor_Pipeline.svg	Monitor Pipeline	Other	68	49
+img/lib/azure2/other/MS_Dev_Box.svg	MS Dev Box	Other	68	68
+img/lib/azure2/other/Azure_Network_Function_Manager.svg	Network Function Manager	Other	60	68
+img/lib/azure2/other/Azure_Network_Function_Manager_Functions.svg	Network Function Manager Functions	Other	68	62
+img/lib/azure2/other/Azure_Network_Manager.svg	Network Manager	Other	64	68
+img/lib/azure2/other/Network_Security_Perimeters.svg	Network Security Perimeters	Other	68	68
+img/lib/azure2/other/Open_Supply_Chain_Platform.svg	Open Supply Chain Platform	Other	68	68
+img/lib/azure2/other/Azure_Orbital.svg	Orbital	Other	68	68
+img/lib/azure2/other/OSConfig.svg	OSConfig	Other	68	57
+img/lib/azure2/other/Peering_Service.svg	Peering Service	Other	68	69
+img/lib/azure2/other/Peerings.svg	Peerings	Other	68	58
+img/lib/azure2/other/Private_Endpoints.svg	Private Endpoints	Other	68	65
+img/lib/azure2/other/Private_Mobile_Network.svg	Private Mobile Network	Other	68	48
+img/lib/azure2/other/Prometheus.svg	Prometheus	Other	68	68
+img/lib/azure2/other/Azure_Quotas.svg	Quotas	Other	68	48
+img/lib/azure2/other/Reserved_Capacity.svg	Reserved Capacity	Other	58	68
+img/lib/azure2/other/Reserved_Capacity_Groups.svg	Reserved Capacity Groups	Other	58	68
+img/lib/azure2/other/Resiliency.svg	Resiliency	Other	58	68
+img/lib/azure2/other/Resource_Guard.svg	Resource Guard	Other	57	68
+img/lib/azure2/other/Resource_Mover.svg	Resource Mover	Other	56	68
+img/lib/azure2/other/RTOS.svg	RTOS	Other	68	68
+img/lib/azure2/other/Savings_Plan.svg	Savings Plan	Other	68	68
+img/lib/azure2/other/SCVMM_Management_Servers.svg	SCVMM Management Servers	Other	68	68
+img/lib/azure2/other/Sonic_Dash.svg	Sonic Dash	Other	62	68
+img/lib/azure2/other/Azure_Sphere.svg	Sphere	Other	66	68
+img/lib/azure2/other/SSH_Keys.svg	SSH Keys	Other	68	60
+img/lib/azure2/other/Storage_Actions.svg	Storage Actions	Other	68	68
+img/lib/azure2/other/Azure_Storage_Mover.svg	Storage Mover	Other	68	67
+img/lib/azure2/other/Storage_Tasks.svg	Storage Tasks	Other	68	68
+img/lib/azure2/other/Azure_Support_Center_Blue.svg	Support Center Blue	Other	60	68
+img/lib/azure2/other/Azure_Sustainability.svg	Support Sustainability	Other	68	68
+img/lib/azure2/other/Targets_Management.svg	Targets Management	Other	68	68
+img/lib/azure2/other/Template_Specs.svg	Template Specs	Other	57	68
+img/lib/azure2/other/Test_Base.svg	Test Base	Other	68	48
+img/lib/azure2/other/Universal_Print.svg	Universal Print	Other	70	60
+img/lib/azure2/other/Update_Center.svg	Update Center	Other	68	68
+img/lib/azure2/other/Video_Analyzers.svg	Video Analyzers	Other	68	48
+img/lib/azure2/other/Azure_Video_Indexer.svg	Video Indexer	Other	60	68
+img/lib/azure2/other/Virtual_Enclaves.svg	Virtual Enclaves	Other	60	68
+img/lib/azure2/other/Virtual_Instance_for_SAP.svg	Virtual Instance for SAP	Other	68	63
+img/lib/azure2/other/VM_Application_Definition.svg	VM Application Definition	Other	68	63
+img/lib/azure2/other/VM_Application_Version.svg	VM Application Version	Other	68	68
+img/lib/azure2/other/WAC.svg	WAC	Other	62	68
+img/lib/azure2/other/WAC_Installer.svg	WAC Installer	Other	68	68
+img/lib/azure2/other/Web_App_Database.svg	Web App Database	Other	68	68
+img/lib/azure2/other/Web_Jobs.svg	Web Jobs	Other	66	68
+img/lib/azure2/other/Windows_Notification_Services.svg	Windows Notification Services	Other	68	68
+img/lib/azure2/other/Windows_Virtual_Desktop.svg	Windows Virtual Desktop	Other	68	68
+img/lib/azure2/other/Worker_Container_App.svg	Worker Container App	Other	68	66
+img/lib/azure2/other/Workspace_Gateway.svg	Workspace Gateway	Other	68	57
+img/lib/azure2/power_platform/AIBuilder.svg	AI Builder	Power Platform	68	68
+img/lib/azure2/power_platform/CopilotStudio.svg	Copilot Studio	Power Platform	68	62
+img/lib/azure2/power_platform/Dataverse.svg	Dataverse	Power Platform	68	52
+img/lib/azure2/power_platform/PowerApps.svg	PowerApps	Power Platform	68	65
+img/lib/azure2/power_platform/PowerAutomate.svg	PowerAutomate	Power Platform	68	54
+img/lib/azure2/power_platform/PowerBI.svg	PowerBI	Power Platform	51	68
+img/lib/azure2/power_platform/PowerFx.svg	PowerFx	Power Platform	68	65
+img/lib/azure2/power_platform/PowerPages.svg	PowerPages	Power Platform	68	68
+img/lib/azure2/power_platform/PowerPlatform.svg	PowerPlatform	Power Platform	64	68
+img/lib/azure2/preview/Azure_Cloud_Shell.svg	Cloud Shell	Preview	68	48
+img/lib/azure2/preview/IoT_Edge.svg	IoT Edge	Preview	68	67
+img/lib/azure2/preview/Private_Link_Hub.svg	Private Link Hub	Preview	60	69
+img/lib/azure2/preview/RTOS.svg	RTOS	Preview	68	68
+img/lib/azure2/preview/Azure_Sphere.svg	Sphere	Preview	66	68
+img/lib/azure2/preview/Static_Apps.svg	Static Apps	Preview	70	56
+img/lib/azure2/preview/Time_Series_Data_Sets.svg	Time Series Data Sets	Preview	48	64
+img/lib/azure2/preview/Web_Environment.svg	Web Environment	Preview	64	66
+img/lib/azure2/preview/Azure_Workbooks.svg	Workbooks	Preview	72	72
+img/lib/azure2/security/Azure_AD_Risky_Signins.svg	AD Risky Signins	Security	68	68
+img/lib/azure2/security/Azure_AD_Risky_Users.svg	AD Risky Users	Security	68	68
+img/lib/azure2/security/Application_Security_Groups.svg	Application Security Groups	Security	56	68
+img/lib/azure2/security/Conditional_Access.svg	Conditional Access	Security	56	68
+img/lib/azure2/security/Azure_Defender.svg	Defender	Security	56	68
+img/lib/azure2/security/Detonation.svg	Detonation	Security	66	68
+img/lib/azure2/security/ExtendedSecurityUpdates.svg	Extended Security Updates	Security	64	70
+img/lib/azure2/security/Identity_Secure_Score.svg	Identity Secure Score	Security	62	68
+img/lib/azure2/security/Key_Vaults.svg	Key Vaults	Security	68	68
+img/lib/azure2/security/Keys.svg	Keys	Security	72	76
+img/lib/azure2/security/MS_Defender_EASM.svg	MS Defender EASM	Security	55	68
+img/lib/azure2/security/Multifactor_Authentication.svg	Multifactor Authentication	Security	55	68
+img/lib/azure2/security/Security_Center.svg	Security Center	Security	56	68
+img/lib/azure2/security/Azure_Sentinel.svg	Sentinel	Security	56	68
+img/lib/azure2/storage/Data_Box.svg	Data Box	Storage	71	68
+img/lib/azure2/storage/Data_Lake_Storage_Gen1.svg	Data Lake Storage Gen1	Storage	64	52
+img/lib/azure2/storage/Data_Share_Invitations.svg	Data Share Invitations	Storage	68	45
+img/lib/azure2/storage/Data_Shares.svg	Data Shares	Storage	64	55
+img/lib/azure2/storage/Data_Virtualization.svg	Data Virtualization	Storage	68	68
+img/lib/azure2/storage/Azure_Fileshare.svg	Fileshare	Storage	68	68
+img/lib/azure2/storage/Azure_HCP_Cache.svg	HCP Cache	Storage	68	63
+img/lib/azure2/storage/Import_Export_Jobs.svg	Import Export Jobs	Storage	64	67
+img/lib/azure2/storage/Azure_NetApp_Files.svg	NetApp Files	Storage	65	52
+img/lib/azure2/storage/Recovery_Services_Vaults.svg	Recovery Services Vaults	Storage	69	60
+img/lib/azure2/storage/Storage_Accounts.svg	Storage Accounts	Storage	65	52
+img/lib/azure2/storage/Storage_Accounts_Classic.svg	Storage Accounts (Classic)	Storage	65	52
+img/lib/azure2/storage/Storage_Explorer.svg	Storage Explorer	Storage	58	68
+img/lib/azure2/storage/Storage_Hubs.svg	Storage Hubs	Storage	68	68
+img/lib/azure2/storage/Storage_Sync_Services.svg	Storage Sync Services	Storage	72	60
+img/lib/azure2/storage/StorSimple_Data_Managers.svg	StorSimple Data Managers	Storage	48	64
+img/lib/azure2/web/Agentic_Web_Apps.svg	Agentic Web Apps	Web	68	59
+img/lib/azure2/web/API_Center.svg	API Center	Web	68	68
+img/lib/azure2/web/App_Space.svg	App Space	Web	68	68
+img/lib/azure2/web/Azure_Media_Service.svg	Media Service	Web	68	68
+img/lib/azure2/web/Notification_Hub_Namespaces.svg	Notification Hub Namespaces	Web	67	56
+img/lib/azure2/web/SignalR.svg	SignalR	Web	68	68

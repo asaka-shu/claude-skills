@@ -25,3 +25,4 @@ git clone git@github.com:asaka-shu/claude-skills.git ~/.claude/skills
 | `grilling` | 計画・設計を1問ずつ徹底的にインタビューして磨く |
 | `domain-modeling` | 用語集（CONTEXT.md）とADRを書きながらドメインモデルを構築 |
 | `grill-me` | 計画を問い詰めるシンプル版 |
+| `drawio` | draw.io の図を生成し、PNG に書き出して自己検証する（AWS / Azure / 一般開発） |

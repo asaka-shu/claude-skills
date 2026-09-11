@@ -1,0 +1,901 @@
+kind	name	label	category	fillColor	strokeColor
+resource	marketplace	Marketplace	General Resources	#1E262E	#ffffff
+resource	general	General	General Resources	#1E262E	#ffffff
+resource	all_products	All Products	General Resources	#1E262E	#ffffff
+resource	analytics	Analytics	Analytics	#8C4FFF	#ffffff
+resource	athena	Athena	Analytics	#8C4FFF	#ffffff
+resource	datazone	DataZone	Analytics	#8C4FFF	#ffffff
+resource	cloudsearch2	CloudSearch	Analytics	#8C4FFF	#ffffff
+resource	elasticsearch_service	OpenSearch Service	Analytics	#8C4FFF	#ffffff
+resource	emr	EMR	Analytics	#8C4FFF	#ffffff
+resource	finspace	FinSpace	Analytics	#8C4FFF	#ffffff
+resource	kinesis	Kinesis	Analytics	#8C4FFF	#ffffff
+resource	kinesis_data_firehose	Data Firehose	Analytics	#8C4FFF	#ffffff
+resource	kinesis_data_streams	Kinesis Data Streams	Analytics	#8C4FFF	#ffffff
+resource	kinesis_video_streams	Kinesis Video Streams	Analytics	#8C4FFF	#ffffff
+resource	managed_service_for_apache_flink	Managed Service for Apache Flink	Analytics	#8C4FFF	#ffffff
+resource	clean_rooms	Clean Rooms	Analytics	#8C4FFF	#ffffff
+resource	redshift	Redshift	Analytics	#8C4FFF	#ffffff
+resource	sagemaker_2	SageMaker	Analytics	#8C4FFF	#ffffff
+resource	entity_resolution	Entity Resolution	Analytics	#8C4FFF	#ffffff
+resource	managed_streaming_for_kafka	Managed Streaming for Apache Kafka	Analytics	#8C4FFF	#ffffff
+resource	glue	Glue	Analytics	#8C4FFF	#ffffff
+resource	glue_databrew	Glue DataBrew	Analytics	#8C4FFF	#ffffff
+resource	lake_formation	Lake Formation	Analytics	#8C4FFF	#ffffff
+resource	data_exchange	Data Exchange	Analytics	#8C4FFF	#ffffff
+resource	application_integration	Application Integration	Application Integration	#E7157B	#ffffff
+resource	api_gateway	API Gateway	Application Integration	#E7157B	#ffffff
+resource	mq	MQ	Application Integration	#E7157B	#ffffff
+resource	sns	Simple Notification Service	Application Integration	#E7157B	#ffffff
+resource	sqs	Simple Queue Service	Application Integration	#E7157B	#ffffff
+resource	appsync	AppSync	Application Integration	#E7157B	#ffffff
+resource	b2b_data_interchange	B2B Data Interchange	Application Integration	#E7157B	#ffffff
+resource	eventbridge	EventBridge	Application Integration	#E7157B	#ffffff
+resource	managed_workflows_for_apache_airflow	Managed Workflows for Apache Airflow	Application Integration	#E7157B	#ffffff
+resource	step_functions	Step Functions	Application Integration	#E7157B	#ffffff
+resource	express_workflow	Express Workflows	Application Integration	#E7157B	#ffffff
+resource	appflow	AppFlow	Application Integration	#E7157B	#ffffff
+resource	cost_management	Cloud Financial Management	Cloud Financial Management	#7AA116	#ffffff
+resource	budgets_2	Budgets	Cloud Financial Management	#7AA116	#ffffff
+resource	cost_and_usage_report	Cost & Usage Report	Cloud Financial Management	#7AA116	#ffffff
+resource	cost_explorer	Cost Explorer	Cloud Financial Management	#7AA116	#ffffff
+resource	finops_agent	FinOps Agent	Cloud Financial Management	#7AA116	#ffffff
+resource	custom_billing_manager	Billing Conductor	Cloud Financial Management	#7AA116	#ffffff
+resource	reserved_instance_reporting	Reserved Instance Reporting	Cloud Financial Management	#7AA116	#ffffff
+resource	savings_plans	Savings Plans	Cloud Financial Management	#7AA116	#ffffff
+resource	blockchain	Blockchain	Blockchain	#ED7100	#ffffff
+resource	managed_blockchain	Managed Blockchain	Blockchain	#ED7100	#ffffff
+resource	business_application	Business Applications	Business Applications	#DD344C	#ffffff
+resource	chime	Chime	Business Applications	#DD344C	#ffffff
+resource	chime_sdk	Chime SDK	Business Applications	#DD344C	#ffffff
+resource	connect	Connect	Business Applications	#DD344C	#ffffff
+resource	pinpoint	Pinpoint	Business Applications	#DD344C	#ffffff
+resource	quick_suite	Quick	Business Applications	#DD344C	#ffffff
+resource	simple_email_service	Simple Email Service	Business Applications	#DD344C	#ffffff
+resource	workdocs	WorkDocs SDK	Business Applications	#DD344C	#ffffff
+resource	workmail	WorkMail	Business Applications	#DD344C	#ffffff
+resource	appfabric	AppFabric	Business Applications	#DD344C	#ffffff
+resource	end_user_messaging	End User Messaging	Business Applications	#DD344C	#ffffff
+resource	supply_chain	Supply Chain	Business Applications	#DD344C	#ffffff
+resource	wickr	Wickr	Business Applications	#DD344C	#ffffff
+resource	compute	Compute	Compute	#ED7100	#ffffff
+resource	ec2	EC2	Compute	#ED7100	#ffffff
+resource	auto_scaling2	EC2 Auto Scaling	Compute	#ED7100	#ffffff
+resource	auto_scaling3	Auto Scaling	Compute	#ED7100	#ffffff
+resource	bottlerocket	Bottlerocket	Compute	#ED7100	#ffffff
+resource	lightsail	Lightsail	Compute	#ED7100	#ffffff
+resource	lightsail_for_research	Lightsail for Research	Compute	#ED7100	#ffffff
+resource	app_runner	App Runner	Compute	#ED7100	#ffffff
+resource	batch	Batch	Compute	#ED7100	#ffffff
+resource	compute_optimizer	Compute Optimizer	Compute	#ED7100	#ffffff
+resource	elastic_beanstalk	Elastic Beanstalk	Compute	#ED7100	#ffffff
+resource	elastic_fabric_adapter	Elastic Fabric Adapter	Compute	#ED7100	#ffffff
+resource	fargate	Fargate	Compute	#ED7100	#ffffff
+resource	ec2_image_builder	EC2 Image Builder	Compute	#ED7100	#ffffff
+resource	elastic_vmware_service	Elastic VMware Service	Compute	#ED7100	#ffffff
+resource	lambda	Lambda	Compute	#ED7100	#ffffff
+resource	local_zones	Local Zones	Compute	#ED7100	#ffffff
+resource	nice_dcv	DCV	Compute	#ED7100	#ffffff
+resource	nitro_enclaves	Nitro Enclaves	Compute	#ED7100	#ffffff
+resource	outposts	Outposts rack	Compute	#ED7100	#ffffff
+resource	outposts_1u_and_2u_servers	Outposts servers	Compute	#ED7100	#ffffff
+resource	parallel_cluster	Parallel Cluster	Compute	#ED7100	#ffffff
+resource	parallel_computing_service	Parallel Computing Service	Compute	#ED7100	#ffffff
+resource	serverless_application_repository	Serverless Application Repository	Compute	#ED7100	#ffffff
+resource	simspace_weaver	SimSpace Weaver	Compute	#ED7100	#ffffff
+resource	elastic_load_balancing	Elastic Load Balancing	Compute	#ED7100	#ffffff
+resource	wavelength	Wavelength	Compute	#ED7100	#ffffff
+resource	contact_center	Customer Experience	Customer Experience	#DD344C	#ffffff
+resource	containers	Containers	Containers	#ED7100	#ffffff
+resource	ecs_anywhere	ECS Anywhere	Containers	#ED7100	#ffffff
+resource	eks_anywhere	EKS Anywhere	Containers	#ED7100	#ffffff
+resource	eks_distro	EKS Distro	Containers	#ED7100	#ffffff
+resource	eks	Elastic Kubernetes Service	Containers	#ED7100	#ffffff
+resource	ecr	Elastic Container Registry	Containers	#ED7100	#ffffff
+resource	ecs	Elastic Container Service	Containers	#ED7100	#ffffff
+resource	red_hat_openshift	Red Hat OpenShift Service on AWS	Containers	#ED7100	#ffffff
+resource	customer_enablement	Customer Enablement	Customer Enablement	#C925D1	#ffffff
+resource	activate	Activate	Customer Enablement	#C925D1	#ffffff
+resource	iq	IQ	Customer Enablement	#C925D1	#ffffff
+resource	managed_services	Managed Services	Customer Enablement	#C925D1	#ffffff
+resource	professional_services	Professional Services	Customer Enablement	#C925D1	#ffffff
+resource	repost	rePost	Customer Enablement	#C925D1	#ffffff
+resource	repost_private	rePost Private	Customer Enablement	#C925D1	#ffffff
+resource	support	Support	Customer Enablement	#C925D1	#ffffff
+resource	training_certification	Training Certification	Customer Enablement	#C925D1	#ffffff
+resource	customer_engagement	Customer Engagement	Customer Engagement	#3334B9	#ffffff
+resource	database	Databases	Databases	#C925D1	#ffffff
+resource	aurora	Aurora	Databases	#C925D1	#ffffff
+resource	documentdb_with_mongodb_compatibility	DocumentDB	Databases	#C925D1	#ffffff
+resource	dynamodb	DynamoDB	Databases	#C925D1	#ffffff
+resource	elasticache	ElastiCache	Databases	#C925D1	#ffffff
+resource	managed_apache_cassandra_service	Managed Apache Cassandra Service	Databases	#C925D1	#ffffff
+resource	neptune	Neptune	Databases	#C925D1	#ffffff
+resource	rds	RDS	Databases	#C925D1	#ffffff
+resource	timestream	Timestream	Databases	#C925D1	#ffffff
+resource	database_migration_service	Database Migration Service	Databases	#C925D1	#ffffff
+resource	oracle_database_at_aws	Oracle Database at AWS	Databases	#C925D1	#ffffff
+resource	keyspaces	Keyspaces	Databases	#C925D1	#ffffff
+resource	memorydb_for_redis	MemoryDB	Databases	#C925D1	#ffffff
+resource	developer_tools	Developer Tools	Developer Tools	#C925D1	#ffffff
+resource	codecatalyst	CodeCatalyst	Developer Tools	#C925D1	#ffffff
+resource	cloud9	Cloud9	Developer Tools	#C925D1	#ffffff
+resource	cloud_control_api	Cloud Control API	Developer Tools	#C925D1	#ffffff
+resource	cloud_development_kit	Cloud Development Kit	Developer Tools	#C925D1	#ffffff
+resource	cloudshell	CloudShell	Developer Tools	#C925D1	#ffffff
+resource	codeartifact	CodeArtifact	Developer Tools	#C925D1	#ffffff
+resource	codebuild	CodeBuild	Developer Tools	#C925D1	#ffffff
+resource	codecommit	CodeCommit	Developer Tools	#C925D1	#ffffff
+resource	codedeploy	CodeDeploy	Developer Tools	#C925D1	#ffffff
+resource	codepipeline	CodePipeline	Developer Tools	#C925D1	#ffffff
+resource	command_line_interface	Command Line Interface	Developer Tools	#C925D1	#ffffff
+resource	fault_injection_simulator	Fault Injection Service	Developer Tools	#C925D1	#ffffff
+resource	corretto	Corretto	Developer Tools	#C925D1	#ffffff
+resource	application_composer	Infrastructure Composer	Developer Tools	#C925D1	#ffffff
+resource	tools_and_sdks	Tools and SDKs	Developer Tools	#C925D1	#ffffff
+resource	xray	X-Ray	Developer Tools	#C925D1	#ffffff
+resource	desktop_and_app_streaming	End User Computing	End User Computing	#01A88D	#ffffff
+resource	workspaces	WorkSpaces	End User Computing	#01A88D	#ffffff
+resource	workspaces_thin_client	WorkSpaces Thin Client	End User Computing	#01A88D	#ffffff
+resource	mobile	Front-End Web & Mobile	Front End Web Mobile	#DD344C	#ffffff
+resource	amplify	Amplify	Front End Web Mobile	#DD344C	#ffffff
+resource	device_farm	Device Farm	Front End Web Mobile	#DD344C	#ffffff
+resource	location_service	Location Service	Front End Web Mobile	#DD344C	#ffffff
+resource	games	Game Tech	Games	#8C4FFF	#ffffff
+resource	gamelift_2	GameLift Servers	Games	#8C4FFF	#ffffff
+resource	gamelift_streams	GameLift Streams	Games	#8C4FFF	#ffffff
+resource	open_3d_engine_2	Open 3D Engine	Games	#8C4FFF	#ffffff
+resource	internet_of_things	Internet of Things	Internet of Things	#7AA116	#ffffff
+resource	freertos	FreeRTOS	Internet of Things	#7AA116	#ffffff
+resource	iot_core	Core	Internet of Things	#7AA116	#ffffff
+resource	iot_device_defender	Device Defender	Internet of Things	#7AA116	#ffffff
+resource	iot_device_management	Device Management	Internet of Things	#7AA116	#ffffff
+resource	iot_events	Events	Internet of Things	#7AA116	#ffffff
+resource	iot_expresslink	ExpressLink	Internet of Things	#7AA116	#ffffff
+resource	iot_fleetwise	FleetWise	Internet of Things	#7AA116	#ffffff
+resource	greengrass	IoT Greengrass	Internet of Things	#7AA116	#ffffff
+resource	iot_sitewise	SiteWise	Internet of Things	#7AA116	#ffffff
+resource	iot_twinmaker	TwinMaker	Internet of Things	#7AA116	#ffffff
+resource	machine_learning	Artificial Intelligence	Artificial Intelligence	#01A88D	#ffffff
+resource	augmented_ai	Augmented AI (A2I)	Artificial Intelligence	#01A88D	#ffffff
+resource	bedrock	Bedrock	Artificial Intelligence	#01A88D	#ffffff
+resource	bedrock_agentcore	Bedrock AgentCore	Artificial Intelligence	#01A88D	#ffffff
+resource	codeguru_2	CodeGuru	Artificial Intelligence	#01A88D	#ffffff
+resource	codewhisperer	CodeWhisperer	Artificial Intelligence	#01A88D	#ffffff
+resource	comprehend	Comprehend	Artificial Intelligence	#01A88D	#ffffff
+resource	comprehend_medical	Comprehend Medical	Artificial Intelligence	#01A88D	#ffffff
+resource	devops_guru	DevOps Guru	Artificial Intelligence	#01A88D	#ffffff
+resource	elastic_inference_2	Elastic Inference	Artificial Intelligence	#01A88D	#ffffff
+resource	forecast	Forecast	Artificial Intelligence	#01A88D	#ffffff
+resource	fraud_detector	Fraud Detector	Artificial Intelligence	#01A88D	#ffffff
+resource	healthlake	HealthLake	Artificial Intelligence	#01A88D	#ffffff
+resource	kendra	Kendra	Artificial Intelligence	#01A88D	#ffffff
+resource	neuron_ml_sdk	Neuron	Artificial Intelligence	#01A88D	#ffffff
+resource	panorama	Panorama	Artificial Intelligence	#01A88D	#ffffff
+resource	lex	Lex	Artificial Intelligence	#01A88D	#ffffff
+resource	lookout_for_equipment	Lookout for Equipment	Artificial Intelligence	#01A88D	#ffffff
+resource	lookout_for_vision	Lookout for Vision	Artificial Intelligence	#01A88D	#ffffff
+resource	monitron	Monitron	Artificial Intelligence	#01A88D	#ffffff
+resource	nova2	Nova	Artificial Intelligence	#01A88D	#ffffff
+resource	omics	HealthOmics	Artificial Intelligence	#01A88D	#ffffff
+resource	healthscribe	HealthScribe	Artificial Intelligence	#01A88D	#ffffff
+resource	personalize	Personalize	Artificial Intelligence	#01A88D	#ffffff
+resource	polly	Polly	Artificial Intelligence	#01A88D	#ffffff
+resource	q	Q	Artificial Intelligence	#01A88D	#ffffff
+resource	rekognition_2	Rekognition	Artificial Intelligence	#01A88D	#ffffff
+resource	sagemaker	SageMaker AI	Artificial Intelligence	#01A88D	#ffffff
+resource	sagemaker_ground_truth	SageMaker Ground Truth	Artificial Intelligence	#01A88D	#ffffff
+resource	sagemaker_studio_lab	SageMaker Studio Lab	Artificial Intelligence	#01A88D	#ffffff
+resource	textract	Textract	Artificial Intelligence	#01A88D	#ffffff
+resource	transcribe	Transcribe	Artificial Intelligence	#01A88D	#ffffff
+resource	translate	Translate	Artificial Intelligence	#01A88D	#ffffff
+resource	apache_mxnet_on_aws	Apache MXNet on AWS	Artificial Intelligence	#01A88D	#ffffff
+resource	app_studio	App Studio	Artificial Intelligence	#01A88D	#ffffff
+resource	deep_learning_amis	Deep Learning AMIs	Artificial Intelligence	#01A88D	#ffffff
+resource	deepracer	DeepRacer	Artificial Intelligence	#01A88D	#ffffff
+resource	healthimaging	HealthImaging	Artificial Intelligence	#01A88D	#ffffff
+resource	tensorflow_on_aws	TensorFlow on AWS	Artificial Intelligence	#01A88D	#ffffff
+resource	torchserve	PyTorch on AWS	Artificial Intelligence	#01A88D	#ffffff
+resource	deep_learning_containers	Deep Learning Containers	Artificial Intelligence	#01A88D	#ffffff
+resource	elemental_inference	Elemental Inference	Artificial Intelligence	#01A88D	#ffffff
+resource	management_and_governance	Management Tools	Management Tools	#E7157B	#ffffff
+resource	multicloud_and_hybrid	Multicloud and Hybrid	Management Tools	#E7157B	#ffffff
+resource	cloudwatch_2	CloudWatch	Management Tools	#E7157B	#ffffff
+resource	managed_service_for_grafana	Managed Grafana	Management Tools	#E7157B	#ffffff
+resource	managed_service_for_prometheus	Managed Service for Prometheus	Management Tools	#E7157B	#ffffff
+resource	app_config	App Config	Management Tools	#E7157B	#ffffff
+resource	app_wizard	Launch Wizard	Management Tools	#E7157B	#ffffff
+resource	application_auto_scaling	Application Auto Scaling	Management Tools	#E7157B	#ffffff
+resource	autoscaling	Auto Scaling	Management Tools	#E7157B	#ffffff
+resource	backint_agent	Backint Agent	Management Tools	#E7157B	#ffffff
+resource	chatbot	Chatbot	Management Tools	#E7157B	#ffffff
+resource	cloudformation	CloudFormation	Management Tools	#E7157B	#ffffff
+resource	cloudtrail	CloudTrail	Management Tools	#E7157B	#ffffff
+resource	codeguru	CodeGuru	Management Tools	#E7157B	#ffffff
+resource	config	Config	Management Tools	#E7157B	#ffffff
+resource	control_tower	Control Tower	Management Tools	#E7157B	#ffffff
+resource	devops_agent	DevOps Agent	Management Tools	#E7157B	#ffffff
+resource	distro_for_opentelemetry	Distro for OpenTelemetry	Management Tools	#E7157B	#ffffff
+resource	license_manager	License Manager	Management Tools	#E7157B	#ffffff
+resource	management_console	Management Console	Management Tools	#E7157B	#ffffff
+resource	console_mobile_application	Console Mobile Application	Management Tools	#E7157B	#ffffff
+resource	organizations	Organizations	Management Tools	#E7157B	#ffffff
+resource	personal_health_dashboard	Health Dashboard	Management Tools	#E7157B	#ffffff
+resource	partner_central	Partner Central	Management Tools	#E7157B	#ffffff
+resource	proton	Proton	Management Tools	#E7157B	#ffffff
+resource	resilience_hub	Resilience Hub	Management Tools	#E7157B	#ffffff
+resource	resource_explorer	Resource Explorer	Management Tools	#E7157B	#ffffff
+resource	service_catalog	Service Catalog	Management Tools	#E7157B	#ffffff
+resource	service_management_connector	Service Management Connector	Management Tools	#E7157B	#ffffff
+resource	systems_manager	Systems Manager	Management Tools	#E7157B	#ffffff
+resource	telco_network_builder	Telco Network Builder	Management Tools	#E7157B	#ffffff
+resource	systems_manager_incident_manager	Systems Manager - Incident Manager	Management Tools	#E7157B	#ffffff
+resource	trusted_advisor	Trusted Advisor	Management Tools	#E7157B	#ffffff
+resource	user_notifications	User Notifications	Management Tools	#E7157B	#ffffff
+resource	well_architect_tool	Well-Architected Tool	Management Tools	#E7157B	#ffffff
+resource	sustainability	Sustainability	Management Tools	#E7157B	#ffffff
+resource	media_services	Media Services	Media Services	#ED7100	#ffffff
+resource	deadline_cloud	Deadline Cloud	Media Services	#ED7100	#ffffff
+resource	elemental	Elemental Appliances & Software	Media Services	#ED7100	#ffffff
+resource	elemental_mediaconnect	Elemental MediaConnect	Media Services	#ED7100	#ffffff
+resource	elemental_mediaconvert	Elemental MediaConvert	Media Services	#ED7100	#ffffff
+resource	elemental_medialive	Elemental MediaLive	Media Services	#ED7100	#ffffff
+resource	elemental_mediapackage	Elemental MediaPackage	Media Services	#ED7100	#ffffff
+resource	elemental_mediastore	Elemental MediaStore	Media Services	#ED7100	#ffffff
+resource	elemental_mediatailor	Elemental MediaTailor	Media Services	#ED7100	#ffffff
+resource	thinkbox_deadline	Thinkbox Deadline	Media Services	#ED7100	#ffffff
+resource	thinkbox_frost	Thinkbox Frost	Media Services	#ED7100	#ffffff
+resource	thinkbox_krakatoa	Thinkbox Krakatoa	Media Services	#ED7100	#ffffff
+resource	thinkbox_stoke	Thinkbox Stoke	Media Services	#ED7100	#ffffff
+resource	thinkbox_xmesh	Thinkbox XMesh	Media Services	#ED7100	#ffffff
+resource	interactive_video	Interactive Video Service	Media Services	#ED7100	#ffffff
+resource	elemental_link	Elemental Link	Media Services	#ED7100	#ffffff
+resource	migration_and_transfer	Migration & Modernization	Migration & Modernization	#01A88D	#ffffff
+resource	application_discovery_service	Application Discovery Service	Migration & Modernization	#01A88D	#ffffff
+resource	datasync	DataSync	Migration & Modernization	#01A88D	#ffffff
+resource	data_transfer_terminal	Data Transfer Terminal	Migration & Modernization	#01A88D	#ffffff
+resource	mainframe_modernization	Mainframe Modernization	Migration & Modernization	#01A88D	#ffffff
+resource	migration_evaluator	Migration Evaluator	Migration & Modernization	#01A88D	#ffffff
+resource	snowball	Snowball	Migration & Modernization	#01A88D	#ffffff
+resource	snowball_edge	Snowball Edge	Migration & Modernization	#01A88D	#ffffff
+resource	cloudendure_migration	Application Migration Service	Migration & Modernization	#01A88D	#ffffff
+resource	transfer_family	Transfer Family	Migration & Modernization	#01A88D	#ffffff
+resource	transform	Transform	Migration & Modernization	#01A88D	#ffffff
+resource	networking_and_content_delivery	Networking & Content Delivery	Network & Content Delivery	#8C4FFF	#ffffff
+resource	application_recovery_controller	Application Recovery Controller	Network & Content Delivery	#8C4FFF	#ffffff
+resource	cloud_directory	Cloud Directory	Network & Content Delivery	#8C4FFF	#ffffff
+resource	cloudfront	CloudFront	Network & Content Delivery	#8C4FFF	#ffffff
+resource	route_53	Route 53	Network & Content Delivery	#8C4FFF	#ffffff
+resource	vpc_privatelink	PrivateLink	Network & Content Delivery	#8C4FFF	#ffffff
+resource	vpc	VPC	Network & Content Delivery	#8C4FFF	#ffffff
+resource	vpc_lattice	VPC Lattice	Network & Content Delivery	#8C4FFF	#ffffff
+resource	app_mesh	App Mesh	Network & Content Delivery	#8C4FFF	#ffffff
+resource	client_vpn	Client VPN	Network & Content Delivery	#8C4FFF	#ffffff
+resource	site_to_site_vpn	Site-to-Site VPN	Network & Content Delivery	#8C4FFF	#ffffff
+resource	cloud_map	Cloud Map	Network & Content Delivery	#8C4FFF	#ffffff
+resource	cloud_wan	Cloud WAN	Network & Content Delivery	#8C4FFF	#ffffff
+resource	direct_connect	Direct Connect	Network & Content Delivery	#8C4FFF	#ffffff
+resource	global_accelerator	Global Accelerator	Network & Content Delivery	#8C4FFF	#ffffff
+resource	rtb_fabric	RTB Fabric	Network & Content Delivery	#8C4FFF	#ffffff
+resource	transit_gateway	Transit Gateway	Network & Content Delivery	#8C4FFF	#ffffff
+resource	verified_access	Verified Access	Network & Content Delivery	#8C4FFF	#ffffff
+resource	interconnect	Interconnect	Network & Content Delivery	#8C4FFF	#ffffff
+resource	quantum_technologies	Quantum Technologies	Quantum Technologies	#ED7100	#ffffff
+resource	braket	Braket	Quantum Technologies	#ED7100	#ffffff
+resource	satellite	Satellite	Satellite	#C925D1	#ffffff
+resource	ground_station	Ground Station	Satellite	#C925D1	#ffffff
+resource	security_identity_and_compliance	Security & Identity	Security & Identity	#DD344C	#ffffff
+resource	cognito	Cognito	Security & Identity	#DD344C	#ffffff
+resource	detective	Detective	Security & Identity	#DD344C	#ffffff
+resource	guardduty	GuardDuty	Security & Identity	#DD344C	#ffffff
+resource	inspector	Inspector	Security & Identity	#DD344C	#ffffff
+resource	macie	Macie	Security & Identity	#DD344C	#ffffff
+resource	security_lake	Security Lake	Security & Identity	#DD344C	#ffffff
+resource	verified_permissions	Verified Permissions	Security & Identity	#DD344C	#ffffff
+resource	artifact	Artifact	Security & Identity	#DD344C	#ffffff
+resource	audit_manager	Audit Manager	Security & Identity	#DD344C	#ffffff
+resource	certificate_manager_3	Certificate Manager	Security & Identity	#DD344C	#ffffff
+resource	cloudhsm	CloudHSM	Security & Identity	#DD344C	#ffffff
+resource	directory_service	Directory Service	Security & Identity	#DD344C	#ffffff
+resource	firewall_manager	Firewall Manager	Security & Identity	#DD344C	#ffffff
+resource	identity_and_access_management	Identity & Access Management	Security & Identity	#DD344C	#ffffff
+resource	key_management_service	Key Management Service	Security & Identity	#DD344C	#ffffff
+resource	network_firewall	Network Firewall	Security & Identity	#DD344C	#ffffff
+resource	payment_cryptography	Payment Cryptography	Security & Identity	#DD344C	#ffffff
+resource	private_certificate_authority	Private Certificate Authority	Security & Identity	#DD344C	#ffffff
+resource	resource_access_manager	Resource Access Manager	Security & Identity	#DD344C	#ffffff
+resource	secrets_manager	Secrets Manager	Security & Identity	#DD344C	#ffffff
+resource	security_agent	Security Agent	Security & Identity	#DD344C	#ffffff
+resource	security_hub	Security Hub	Security & Identity	#DD344C	#ffffff
+resource	security_incident_response	Security Incident Response	Security & Identity	#DD344C	#ffffff
+resource	shield	Shield	Security & Identity	#DD344C	#ffffff
+resource	signer	Signer	Security & Identity	#DD344C	#ffffff
+resource	single_sign_on	IAM Identity Center	Security & Identity	#DD344C	#ffffff
+resource	waf	WAF	Security & Identity	#DD344C	#ffffff
+resource	serverless	Serverless	Serverless	#8C4FFF	#ffffff
+resource	storage	Storage	Storage	#7AA116	#ffffff
+resource	elastic_block_store	Elastic Block Store	Storage	#7AA116	#ffffff
+resource	file_cache	File Cache	Storage	#7AA116	#ffffff
+resource	elastic_file_system	Elastic File System	Storage	#7AA116	#ffffff
+resource	fsx	FSx	Storage	#7AA116	#ffffff
+resource	fsx_for_lustre	FSx for Lustre	Storage	#7AA116	#ffffff
+resource	fsx_for_netapp_ontap	FSx for NetApp ONTAP	Storage	#7AA116	#ffffff
+resource	fsx_for_openzfs	FSx for OpenZFS	Storage	#7AA116	#ffffff
+resource	fsx_for_windows_file_server	FSx for Windows File Server	Storage	#7AA116	#ffffff
+resource	s3_on_outposts_storage	S3 on Outposts	Storage	#7AA116	#ffffff
+resource	glacier	S3 Glacier	Storage	#7AA116	#ffffff
+resource	s3	Simple Storage Service (S3)	Storage	#7AA116	#ffffff
+resource	backup	Backup	Storage	#7AA116	#ffffff
+resource	storage_gateway	Storage Gateway	Storage	#7AA116	#ffffff
+resource	cloudendure_disaster_recovery	Elastic Disaster Recovery	Storage	#7AA116	#ffffff
+shape	marketplace	Marketplace	General Resources	#232F3D	none
+shape	all_products	All Products	General Resources	#232F3D	none
+shape	alert	Alert	General Resources	#232F3D	none
+shape	authenticated_user	Authenticated User	General Resources	#232F3D	none
+shape	management_console2	Management Console	General Resources	#232F3D	none
+shape	camera2	Camera	General Resources	#232F3D	none
+shape	chat	Chat	General Resources	#232F3D	none
+shape	client	Client	General Resources	#232F3D	none
+shape	cold_storage	Cold Storage	General Resources	#232F3D	none
+shape	credentials	Credentials	General Resources	#232F3D	none
+shape	corporate_data_center	Corporate Data Center	General Resources	#232F3D	none
+shape	data_stream	Data Stream	General Resources	#232F3D	none
+shape	data_table	Data Table	General Resources	#232F3D	none
+shape	disk	Disk	General Resources	#232F3D	none
+shape	document	Document	General Resources	#232F3D	none
+shape	documents3	Documents	General Resources	#232F3D	none
+shape	documents	Documents	General Resources	#232F3D	none
+shape	documents2	Documents	General Resources	#232F3D	none
+shape	email_2	Email	General Resources	#232F3D	none
+shape	forums	Forums	General Resources	#232F3D	none
+shape	gear	Gear	General Resources	#232F3D	none
+shape	generic_application	Generic Application	General Resources	#232F3D	none
+shape	generic_database	Generic Database	General Resources	#232F3D	none
+shape	git_repository	Git Repository	General Resources	#232F3D	none
+shape	generic_firewall	Generic Firewall	General Resources	#232F3D	none
+shape	globe	Globe	General Resources	#232F3D	none
+shape	folder	Folder	General Resources	#232F3D	none
+shape	folders	Folders	General Resources	#232F3D	none
+shape	internet	Internet	General Resources	#232F3D	none
+shape	internet_alt1	Internet	General Resources	#232F3D	none
+shape	internet_alt2	Internet	General Resources	#232F3D	none
+shape	internet_alt22	Internet	General Resources	#232F3D	none
+shape	json_script	JSON Script	General Resources	#232F3D	none
+shape	logs	Logs	General Resources	#232F3D	none
+shape	magnifying_glass_2	Magnifying Glass	General Resources	#232F3D	none
+shape	metrics	Metrics	General Resources	#232F3D	none
+shape	mobile_client	Mobile Client	General Resources	#232F3D	none
+shape	multimedia	Multimedia	General Resources	#232F3D	none
+shape	office_building	Office Building	General Resources	#232F3D	none
+shape	programming_language	Programming Language	General Resources	#232F3D	none
+shape	question	Question	General Resources	#232F3D	none
+shape	recover	Recover	General Resources	#232F3D	none
+shape	saml_token	SAML Token	General Resources	#232F3D	none
+shape	ssl_padlock	SSL Padlock	General Resources	#232F3D	none
+shape	tape_storage	Tape Storage	General Resources	#232F3D	none
+shape	traditional_server	Traditional Server	General Resources	#232F3D	none
+shape	user	User	General Resources	#232F3D	none
+shape	users	Users	General Resources	#232F3D	none
+shape	external_toolkit	Toolkit	General Resources	#232F3D	none
+shape	external_sdk	SDK	General Resources	#232F3D	none
+shape	servers	Servers	General Resources	#232F3D	none
+shape	shield2	Shield	General Resources	#232F3D	none
+shape	source_code	Source Code	General Resources	#232F3D	none
+shape	athena_data_source_connectors	Athena Data Source Connectors	Analytics	#8C4FFF	none
+shape	search_documents	CloudSearch Search Documents	Analytics	#8C4FFF	none
+shape	datazone_business_data_catalog	DataZone Business Data Catalog	Analytics	#8C4FFF	none
+shape	datazone_data_portal	DataZone Data Portal	Analytics	#8C4FFF	none
+shape	datazone_data_projects	DataZone Data Projects	Analytics	#8C4FFF	none
+shape	cluster	HDFS Cluster	Analytics	#8C4FFF	none
+shape	msk_amazon_msk_connect	MSK Connect	Analytics	#8C4FFF	none
+shape	opensearch_service_cluster_administrator_node	OpenSearch Service Cluster Administrator Node	Analytics	#8C4FFF	none
+shape	opensearch_service_data_node	OpenSearch Service Data Node	Analytics	#8C4FFF	none
+shape	opensearch_service_index	OpenSearch Service Index	Analytics	#8C4FFF	none
+shape	opensearch_observability	OpenSearch Service Observability	Analytics	#8C4FFF	none
+shape	opensearch_dashboards	OpenSearch Service Dashboards	Analytics	#8C4FFF	none
+shape	opensearch_ingestion	OpenSearch Service Ingestion	Analytics	#8C4FFF	none
+shape	opensearch_service_traces	OpenSearch Service Traces	Analytics	#8C4FFF	none
+shape	opensearch_service_ultrawarm_node	OpenSearch Service UltraWarm Node	Analytics	#8C4FFF	none
+shape	redshift_auto_copy	Redshift Auto Copy	Analytics	#8C4FFF	none
+shape	redshift_data_sharing_governance	Redshift Data Sharing Governance	Analytics	#8C4FFF	none
+shape	data_lake_resource_icon	Data Lake	Analytics	#8C4FFF	none
+shape	emr_engine	EMR Engine	Analytics	#8C4FFF	none
+shape	hdfs_cluster	HDFS Cluster	Analytics	#8C4FFF	none
+shape	dense_compute_node	Dense Compute Node	Analytics	#8C4FFF	none
+shape	dense_storage_node	Dense Storage Node	Analytics	#8C4FFF	none
+shape	redshift_ra3	Redshift RA3	Analytics	#8C4FFF	none
+shape	redshift_streaming_ingestion	Redshift Streaming Ingestion	Analytics	#8C4FFF	none
+shape	data_exchange_for_apis	Data Exchange for APIs	Analytics	#8C4FFF	none
+shape	aws_glue_for_ray	Glue for Ray	Analytics	#8C4FFF	none
+shape	glue_crawlers	Crawler	Analytics	#8C4FFF	none
+shape	glue_databrew	Glue DataBrew	Analytics	#8C4FFF	none
+shape	glue_data_catalog	Glue Data Catalog	Analytics	#8C4FFF	none
+shape	aws_glue_data_quality	Glue Data Quality	Analytics	#8C4FFF	none
+shape	redshift_ml	Redshift ML	Analytics	#8C4FFF	none
+shape	redshift_query_editor_v20_light	Redshift Query Editor v2.0	Analytics	#8C4FFF	none
+shape	endpoint	API Gateway Endpoint	Application Integration	#E7157B	none
+shape	email_notification	Email Notification	Application Integration	#E7157B	none
+shape	event	Event	Application Integration	#E7157B	none
+shape	eventbridge_pipes	EventBridge Pipes	Application Integration	#E7157B	none
+shape	eventbridge_custom_event_bus_resource	Custom Event Bus	Application Integration	#E7157B	none
+shape	eventbridge_default_event_bus_resource	Default Event Bus	Application Integration	#E7157B	none
+shape	eventbridge_saas_partner_event_bus_resource	SaaS Partner Event	Application Integration	#E7157B	none
+shape	eventbridge_scheduler	EventBridge Scheduler	Application Integration	#E7157B	none
+shape	eventbridge_schema	EventBridge Schema	Application Integration	#E7157B	none
+shape	eventbridge_schema_registry	EventBridge Schema Registry	Application Integration	#E7157B	none
+shape	mq_broker	MQ Broker	Application Integration	#E7157B	none
+shape	http_notification	HTTP Notification	Application Integration	#E7157B	none
+shape	topic	Topic	Application Integration	#E7157B	none
+shape	message	Message	Application Integration	#E7157B	none
+shape	queue	Queue	Application Integration	#E7157B	none
+shape	rule_3	Rule	Application Integration	#E7157B	none
+shape	blockchain_resource	Blockchain	Blockchain	#ED7100	none
+shape	pinpoint_journey	Pinpoint Journey	Business Applications	#DD344C	none
+shape	email	Email	Business Applications	#DD344C	none
+shape	a1_instance	A1 Instance	Compute	#ED7100	none
+shape	ami	AMI Resource	Compute	#ED7100	none
+shape	auto_scaling2	Auto Scaling	Compute	#ED7100	none
+shape	c4_instance	C4 Instance	Compute	#ED7100	none
+shape	c5_instance	C5 Instance	Compute	#ED7100	none
+shape	c5a	C5a Instance	Compute	#ED7100	none
+shape	c5ad	C5ad Instance	Compute	#ED7100	none
+shape	c5d	C5d Instance	Compute	#ED7100	none
+shape	c5n_instance	C5n Instance	Compute	#ED7100	none
+shape	ec2_c6a_instance	C6a Instance	Compute	#ED7100	none
+shape	c6gd	C6gd Instance	Compute	#ED7100	none
+shape	c6g_instance	C6g Instance	Compute	#ED7100	none
+shape	ec2_c6gn_instance	C6gn Instance	Compute	#ED7100	none
+shape	ec2_c6i_instance	C6i Instance	Compute	#ED7100	none
+shape	ec2_c6in_instance	C6in Instance	Compute	#ED7100	none
+shape	ec2_c7g_instance	C7g Instance	Compute	#ED7100	none
+shape	ec2_c7gn_instance	C7gn Instance	Compute	#ED7100	none
+shape	d2_instance	D2 Instance	Compute	#ED7100	none
+shape	d3en_instance	D3en Instance	Compute	#ED7100	none
+shape	d3_instance	D3 Instance	Compute	#ED7100	none
+shape	db_on_instance2	DB Instance	Compute	#ED7100	none
+shape	ec2_dl1_instance	DL1 Instance	Compute	#ED7100	none
+shape	rescue	Rescue	Compute	#ED7100	none
+shape	application	Elastic Beanstalk Application	Compute	#ED7100	none
+shape	deployment	Deployment	Compute	#ED7100	none
+shape	elastic_ip_address	Elastic IP Address	Compute	#ED7100	none
+shape	f1_instance	F1 Instance	Compute	#ED7100	none
+shape	g3_instance	G3 Instance	Compute	#ED7100	none
+shape	g4ad_instance	G4ad Instance	Compute	#ED7100	none
+shape	g4dn	G4dn Instance	Compute	#ED7100	none
+shape	ec2_g5g_instance	G5g Instance	Compute	#ED7100	none
+shape	ec2_g5_instance	G5 Instance	Compute	#ED7100	none
+shape	h1_instance	H1 Instance	Compute	#ED7100	none
+shape	habana_gaudi	Habana Gaudi Instance	Compute	#ED7100	none
+shape	high_memory_instance	High Memory Instance	Compute	#ED7100	none
+shape	ec2_hpc6a_instance	Hpc6a Instance	Compute	#ED7100	none
+shape	ec2_hpc6id_instance	Hpc6id Instance	Compute	#ED7100	none
+shape	i2	I2 Instance	Compute	#ED7100	none
+shape	i3en	I3en Instance	Compute	#ED7100	none
+shape	i3_instance	I3 Instance	Compute	#ED7100	none
+shape	ec2_i4i_instance	I4i Instance	Compute	#ED7100	none
+shape	ec2_im4gn_instance	Im4gn Instance	Compute	#ED7100	none
+shape	inf1	Inf1	Compute	#ED7100	none
+shape	ec2_inf2_instance	Inf2	Compute	#ED7100	none
+shape	inferentia	Inferentia	Compute	#ED7100	none
+shape	ec2_aws_microservice_extractor_for_net	EC2 AWS Microservice Extractor for .NET	Compute	#ED7100	none
+shape	instance2	Instance	Compute	#ED7100	none
+shape	instances	Instances	Compute	#ED7100	none
+shape	instance_with_cloudwatch2	Instance with CloudWatch	Compute	#ED7100	none
+shape	ec2_is4gen_instance	Is4gen Instance	Compute	#ED7100	none
+shape	ec2_m1_mac_instance	EC2 M1 Mac Instance	Compute	#ED7100	none
+shape	lambda_function	Lambda Function	Compute	#ED7100	none
+shape	m4_instance	M4 Instance	Compute	#ED7100	none
+shape	m5a_instance	M5a Instance	Compute	#ED7100	none
+shape	m5d_instance	M5d Instance	Compute	#ED7100	none
+shape	m5dn_instance	M5dn Instance	Compute	#ED7100	none
+shape	m5_instance	M5 Instance	Compute	#ED7100	none
+shape	m5n_instance	M5n Instance	Compute	#ED7100	none
+shape	m5zn_instance	M5zn Instance	Compute	#ED7100	none
+shape	ec2_m6a_instance	M6a Instance	Compute	#ED7100	none
+shape	m6gd_instance	M6gd Instance	Compute	#ED7100	none
+shape	m6g_instance	M6g Instance	Compute	#ED7100	none
+shape	ec2_m6idn_instance	M6idn Instance	Compute	#ED7100	none
+shape	ec2_m6i_instance	M6i Instance	Compute	#ED7100	none
+shape	ec2_m6in_instance	M6in Instance	Compute	#ED7100	none
+shape	mac_instance	Mac Instance	Compute	#ED7100	none
+shape	optimized_instance	Optimized Instance	Compute	#ED7100	none
+shape	p2_instance	P2 Instance	Compute	#ED7100	none
+shape	p3dn_instance	P3dn Instance	Compute	#ED7100	none
+shape	p3_instance	P3 Instance	Compute	#ED7100	none
+shape	ec2_p4de_instance	P4de Instance	Compute	#ED7100	none
+shape	p4d_instance	P4d Instance	Compute	#ED7100	none
+shape	p4_instance	P4 Instance	Compute	#ED7100	none
+shape	r4_instance	R4 Instance	Compute	#ED7100	none
+shape	r5ad_instance	R5ad Instance	Compute	#ED7100	none
+shape	r5a_instance	R5a Instance	Compute	#ED7100	none
+shape	r5b_instance	R5b Instance	Compute	#ED7100	none
+shape	r5d_instance	R5d Instance	Compute	#ED7100	none
+shape	r5gd_instance	R5gd Instance	Compute	#ED7100	none
+shape	r5_instance	R5 Instance	Compute	#ED7100	none
+shape	r5n_instance	R5n Instance	Compute	#ED7100	none
+shape	ec2_r6a_instance	R6a Instance	Compute	#ED7100	none
+shape	r6g_instance	R6g Instance	Compute	#ED7100	none
+shape	ec2_r6idn_instance	R6idn Instance	Compute	#ED7100	none
+shape	ec2_r6i_instance	R6i Instance	Compute	#ED7100	none
+shape	ec2_r6in_instance	R6in Instance	Compute	#ED7100	none
+shape	ec2_r7iz_instance	R7iz Instance	Compute	#ED7100	none
+shape	rdn_instance	Rdn Instance	Compute	#ED7100	none
+shape	spot_instance	Spot Instance	Compute	#ED7100	none
+shape	t2_instance	T2 Instance	Compute	#ED7100	none
+shape	t3a_instance	T3a Instance	Compute	#ED7100	none
+shape	t3_instance	T3 Instance	Compute	#ED7100	none
+shape	t4g_instance	T4g Instance	Compute	#ED7100	none
+shape	trainium_instance	Trainium Instance	Compute	#ED7100	none
+shape	ec2_trn1_instance	Trn1 Instance	Compute	#ED7100	none
+shape	ec2_vt1_instance	Vt1 Instance	Compute	#ED7100	none
+shape	x1e_instance	X1e Instance	Compute	#ED7100	none
+shape	x1_instance2	X1 Instance	Compute	#ED7100	none
+shape	ec2_x2gd_instance	X2gd Instance	Compute	#ED7100	none
+shape	ec2_x2idn_instance	X2idn Instance	Compute	#ED7100	none
+shape	ec2_x2iedn_instance	X2iedn Instance	Compute	#ED7100	none
+shape	ec2_x2iezn_instance	X2iezn Instance	Compute	#ED7100	none
+shape	z1d_instance	z1d Instance	Compute	#ED7100	none
+shape	ecs_copilot_cli	ECS copilot CLI	Containers	#ED7100	none
+shape	registry	Registry	Containers	#ED7100	none
+shape	container_registry_image	Image	Containers	#ED7100	none
+shape	container_1	Container	Containers	#ED7100	none
+shape	container_2	Container	Containers	#ED7100	none
+shape	container_3	Container	Containers	#ED7100	none
+shape	ecs_anywhere	ECS Anywhere	Containers	#ED7100	none
+shape	ecs_service_connect	ECS Service Connect	Containers	#ED7100	none
+shape	ecs_service	Service	Containers	#ED7100	none
+shape	ecs_task	Task	Containers	#ED7100	none
+shape	eks_on_outposts	EKS On Outposts	Containers	#ED7100	none
+shape	attribute	Attribute	Databases	#C925D1	none
+shape	attributes	Attributes	Databases	#C925D1	none
+shape	aurora_instance	Aurora Instance	Databases	#C925D1	none
+shape	aurora_instance_alt	Aurora Instance	Databases	#C925D1	none
+shape	rds_instance	RDS Instance	Databases	#C925D1	none
+shape	rds_instance_alt	RDS Instance	Databases	#C925D1	none
+shape	rds_mariadb_instance	MariaDB Instance	Databases	#C925D1	none
+shape	rds_mariadb_instance_alt	MariaDB Instance	Databases	#C925D1	none
+shape	rds_mysql_instance	MySQL Instance	Databases	#C925D1	none
+shape	rds_mysql_instance_alt	MySQL Instance	Databases	#C925D1	none
+shape	rds_oracle_instance	Oracle Instance	Databases	#C925D1	none
+shape	rds_oracle_instance_alt	Oracle Instance	Databases	#C925D1	none
+shape	rds_piops	PIOPS Instance	Databases	#C925D1	none
+shape	rds_postgresql_instance	Postgre SQL Instance	Databases	#C925D1	none
+shape	rds_postgresql_instance_alt	Postgre SQL Instance	Databases	#C925D1	none
+shape	rds_proxy	RDS Proxy Instance	Databases	#C925D1	none
+shape	rds_proxy_alt	RDS Proxy Instance	Databases	#C925D1	none
+shape	rds_sql_server_instance	SQL Server Instance	Databases	#C925D1	none
+shape	rds_sql_server_instance_alt	SQL Server Instance	Databases	#C925D1	none
+shape	documentdb_elastic_clusters	DocumentDB Elastic Clusters	Databases	#C925D1	none
+shape	dynamodb_dax	DynamoDB Accelerator	Databases	#C925D1	none
+shape	global_secondary_index	Global Secondary Index	Databases	#C925D1	none
+shape	item	Item	Databases	#C925D1	none
+shape	items	Items	Databases	#C925D1	none
+shape	dynamodb_standard_access_table_class	DynamoDB Standard Access Table Class	Databases	#C925D1	none
+shape	dynamodb_standard_infrequent_access_table_class	DynamoDB Standard Infrequent Access Table Class	Databases	#C925D1	none
+shape	dynamodb_stream	DynamoDB Stream	Databases	#C925D1	none
+shape	table	Table	Databases	#C925D1	none
+shape	cache_node	Cache Node	Databases	#C925D1	none
+shape	elasticache_for_memcached	ElastiCache for Memcached	Databases	#C925D1	none
+shape	elasticache_for_redis	ElastiCache for Redis	Databases	#C925D1	none
+shape	elasticache_for_valkey	ElastiCache for Valkey	Databases	#C925D1	none
+shape	rds_blue_green_deployments	RDS Blue Green Deployments	Databases	#C925D1	none
+shape	rds_multi_az	RDS Multi-AZ	Databases	#C925D1	none
+shape	rds_optimized_writes	RDS Optimized Writes	Databases	#C925D1	none
+shape	rds_trusted_language_extensions_for_postgresql	Trusted Language Extensions for PostgreSQL	Databases	#C925D1	none
+shape	rds_multi_az_db_cluster	RDS Multi-AZ DB Cluster	Databases	#C925D1	none
+shape	database_migration_workflow_job	Database Migration Workflow / Job	Databases	#C925D1	none
+shape	cloud9	Cloud9	Developer Tools	#C925D1	none
+shape	workspaces_family_amazon_workspaces_core	WorkSpaces Family Amazon Workspaces Core	End User Computing	#01A88D	none
+shape	workspaces_workspaces_web	WorkSpaces Secure Browser	End User Computing	#01A88D	none
+shape	location_service_geofence	Location Service Geofence	Front End Web Mobile	#DD344C	none
+shape	location_service_map	Location Service Map	Front End Web Mobile	#DD344C	none
+shape	location_service_place	Location Service Place	Front End Web Mobile	#DD344C	none
+shape	location_service_routes	Location Service Routes	Front End Web Mobile	#DD344C	none
+shape	location_service_track	Location Service Track	Front End Web Mobile	#DD344C	none
+shape	amplify_aws_amplify_studio	Amplify Studio	Front End Web Mobile	#DD344C	none
+shape	iot_lorawan_protocol	LoRaWAN Protocol	Internet of Things	#7AA116	none
+shape	iot_sailboat	Sailboat	Internet of Things	#7AA116	none
+shape	sensor	Sensor	Internet of Things	#7AA116	none
+shape	iot_core_device_advisor	IoT Core Device Advisor	Internet of Things	#7AA116	none
+shape	iot_core_device_location	IoT Core Device Location	Internet of Things	#7AA116	none
+shape	notebook	Notebook	Internet of Things	#7AA116	none
+shape	connector	Connector	Internet of Things	#7AA116	none
+shape	iot_greengrass_interprocess_communication	Greengrass Interprocess Communication	Internet of Things	#7AA116	none
+shape	iot_greengrass_protocol	Greengrass Protocol	Internet of Things	#7AA116	none
+shape	iot_greengrass_recipe	Greengrass Recipe	Internet of Things	#7AA116	none
+shape	iot_greengrass_stream_manager	Greengrass Stream Manager	Internet of Things	#7AA116	none
+shape	action	Action	Internet of Things	#7AA116	none
+shape	actuator	Actuator	Internet of Things	#7AA116	none
+shape	alexa_voice_service_2	Alexa Voice Service	Internet of Things	#7AA116	none
+shape	alexa_enabled_device_2	Alexa Enabled Device	Internet of Things	#7AA116	none
+shape	alexa_skill	Alexa Skill	Internet of Things	#7AA116	none
+shape	bank	Bank	Internet of Things	#7AA116	none
+shape	bicycle	Bicycle	Internet of Things	#7AA116	none
+shape	camera	Camera	Internet of Things	#7AA116	none
+shape	car	Car	Internet of Things	#7AA116	none
+shape	cart	Cart	Internet of Things	#7AA116	none
+shape	certificate_manager	Certificate	Internet of Things	#7AA116	none
+shape	coffee_pot	Coffee Pot	Internet of Things	#7AA116	none
+shape	desired_state	Desired State	Internet of Things	#7AA116	none
+shape	iot_device_gateway	Device Gateway	Internet of Things	#7AA116	none
+shape	iot_device_jobs_resource	Device Jobs	Internet of Things	#7AA116	none
+shape	iot_device_management_fleet	Device Management Fleet	Internet of Things	#7AA116	none
+shape	iot_device_tester	Device Tester	Internet of Things	#7AA116	none
+shape	iot_greengrass_artifact	Greengrass Artifact	Internet of Things	#7AA116	none
+shape	iot_greengrass_component	Greengrass Component	Internet of Things	#7AA116	none
+shape	iot_greengrass_component_machine_learning	Greengrass Component Machine Learning	Internet of Things	#7AA116	none
+shape	iot_greengrass_component_nucleus	Greengrass Component Nucleus	Internet of Things	#7AA116	none
+shape	iot_greengrass_component_private	Greengrass Component Private	Internet of Things	#7AA116	none
+shape	iot_greengrass_component_public	Greengrass Component Public	Internet of Things	#7AA116	none
+shape	door_lock	Door Lock	Internet of Things	#7AA116	none
+shape	echo	Echo	Internet of Things	#7AA116	none
+shape	factory	Factory	Internet of Things	#7AA116	none
+shape	firetv	Fire TV	Internet of Things	#7AA116	none
+shape	firetv_stick	Fire TV Stick	Internet of Things	#7AA116	none
+shape	generic	Generic	Internet of Things	#7AA116	none
+shape	hardware_board	Hardware Board	Internet of Things	#7AA116	none
+shape	house	House	Internet of Things	#7AA116	none
+shape	http2_protocol	HTTP2 protocol	Internet of Things	#7AA116	none
+shape	http_protocol	HTTP protocol	Internet of Things	#7AA116	none
+shape	iot_certificate	IoT Certificate	Internet of Things	#7AA116	none
+shape	lightbulb	Lightbulb	Internet of Things	#7AA116	none
+shape	medical_emergency	Medical Emergency	Internet of Things	#7AA116	none
+shape	mqtt_protocol	MQTT Protocol	Internet of Things	#7AA116	none
+shape	iot_sitewise_asset	SiteWise Asset	Internet of Things	#7AA116	none
+shape	iot_sitewise_asset_hierarchy	SiteWise Asset Hierarchy	Internet of Things	#7AA116	none
+shape	iot_sitewise_asset_model	SiteWise Asset Model	Internet of Things	#7AA116	none
+shape	iot_sitewise_asset_properties	SiteWise Asset Properties	Internet of Things	#7AA116	none
+shape	iot_sitewise_data_streams	SiteWise Data Streams	Internet of Things	#7AA116	none
+shape	iot_over_the_air_update	Over-The-Air Update	Internet of Things	#7AA116	none
+shape	police_emergency	Police Emergency	Internet of Things	#7AA116	none
+shape	policy	Policy	Internet of Things	#7AA116	none
+shape	reported_state	Reported State	Internet of Things	#7AA116	none
+shape	rule	Rule	Internet of Things	#7AA116	none
+shape	servo	Servo	Internet of Things	#7AA116	none
+shape	shadow	Shadow	Internet of Things	#7AA116	none
+shape	simulator	Simulator	Internet of Things	#7AA116	none
+shape	iot_thing_freertos_device	FreeRTOS Device	Internet of Things	#7AA116	none
+shape	iot_thing_humidity_sensor	Humidity Sensor	Internet of Things	#7AA116	none
+shape	iot_thing_industrial_pc	Industrial PC	Internet of Things	#7AA116	none
+shape	iot_thing_plc	PLC	Internet of Things	#7AA116	none
+shape	iot_thing_relay	Relay	Internet of Things	#7AA116	none
+shape	iot_thing_stacklight	Stacklight	Internet of Things	#7AA116	none
+shape	iot_thing_temperature_humidity_sensor	Temperature Humidity Sensor	Internet of Things	#7AA116	none
+shape	iot_thing_temperature_sensor	Temperature Sensor	Internet of Things	#7AA116	none
+shape	iot_thing_temperature_vibration_sensor	Temperature Vibration Sensor	Internet of Things	#7AA116	none
+shape	iot_thing_vibration_sensor	Vibration Sensor	Internet of Things	#7AA116	none
+shape	thermostat	Thermostat	Internet of Things	#7AA116	none
+shape	topic_2	Topic	Internet of Things	#7AA116	none
+shape	travel	Travel	Internet of Things	#7AA116	none
+shape	utility	Utility	Internet of Things	#7AA116	none
+shape	windfarm	Windfarm	Internet of Things	#7AA116	none
+shape	devops_guru_insights	DevOps Guru Insights	Artificial Intelligence	#01A88D	none
+shape	rekognition_image	Rekognition image	Artificial Intelligence	#01A88D	none
+shape	rekognition_video	Rekognition video	Artificial Intelligence	#01A88D	none
+shape	sagemaker_canvas	SageMaker Canvas	Artificial Intelligence	#01A88D	none
+shape	sagemaker_geospatial_ml	SageMaker Geospatial ML	Artificial Intelligence	#01A88D	none
+shape	sagemaker_model	Model	Artificial Intelligence	#01A88D	none
+shape	sagemaker_notebook	Notebook	Artificial Intelligence	#01A88D	none
+shape	sagemaker_shadow_testing	Shadow Testing	Artificial Intelligence	#01A88D	none
+shape	sagemaker_train	Train	Artificial Intelligence	#01A88D	none
+shape	textract_analyze_lending	Textract Analyze Lending	Artificial Intelligence	#01A88D	none
+shape	alarm	Alarm	Management Tools	#E7157B	none
+shape	cloudwatch_cross_account_observability	CloudWatch Cross Account Observability	Management Tools	#E7157B	none
+shape	cloudwatch_data_protection	CloudWatch Data Protection	Management Tools	#E7157B	none
+shape	event_event_based	Event (Event-Based)	Management Tools	#E7157B	none
+shape	event_time_based	Event (Time-Based)	Management Tools	#E7157B	none
+shape	cloudwatch_evidently	CloudWatch Evidently	Management Tools	#E7157B	none
+shape	cloudwatch_logs	CloudWatch Logs	Management Tools	#E7157B	none
+shape	cloudwatch_metrics_insights	CloudWatch Metrics Insights	Management Tools	#E7157B	none
+shape	rule_2	Rule	Management Tools	#E7157B	none
+shape	cloudwatch_rum	CloudWatch RUM	Management Tools	#E7157B	none
+shape	cloudwatch_synthetics	CloudWatch Synthetics	Management Tools	#E7157B	none
+shape	change_set	Change Set	Management Tools	#E7157B	none
+shape	stack	Stack	Management Tools	#E7157B	none
+shape	template	Template	Management Tools	#E7157B	none
+shape	cloudtrail_cloudtrail_lake	CloudTrail Lake	Management Tools	#E7157B	none
+shape	license_manager_license_blending	License Manager License Blending	Management Tools	#E7157B	none
+shape	license_manager_application_discovery	License Manager Application Discovery	Management Tools	#E7157B	none
+shape	instances_2	Instances	Management Tools	#E7157B	none
+shape	stack2	Stack	Management Tools	#E7157B	none
+shape	organizations_account	Account	Management Tools	#E7157B	none
+shape	organizations_account2	Organizations Account	Management Tools	#E7157B	none
+shape	organizations_management_account	Organizations Management Account	Management Tools	#E7157B	none
+shape	organizations_management_account2	Organizations Management Account	Management Tools	#E7157B	none
+shape	organizations_organizational_unit2	Organizational Unit	Management Tools	#E7157B	none
+shape	systems_manager_application_manager	Application Manager	Management Tools	#E7157B	none
+shape	systems_manager_change_calendar	Change Calendar	Management Tools	#E7157B	none
+shape	systems_manager_change_manager	Change Manager	Management Tools	#E7157B	none
+shape	systems_manager_compliance	Compliance	Management Tools	#E7157B	none
+shape	systems_manager_distributor	Distributor	Management Tools	#E7157B	none
+shape	shield_shield_advanced	Shield Advanced	Management Tools	#E7157B	none
+shape	automation	Automation	Management Tools	#E7157B	none
+shape	systems_manager_incident_manager	Incident Manager	Management Tools	#E7157B	none
+shape	inventory	Inventory	Management Tools	#E7157B	none
+shape	maintenance_windows	Maintenance Windows	Management Tools	#E7157B	none
+shape	parameter_store	Parameter Store	Management Tools	#E7157B	none
+shape	patch_manager	Patch Manager	Management Tools	#E7157B	none
+shape	run_command	Run Command	Management Tools	#E7157B	none
+shape	systems_manager_session_manager	Session Manager	Management Tools	#E7157B	none
+shape	state_manager	State Manager	Management Tools	#E7157B	none
+shape	checklist	Checklist	Management Tools	#E7157B	none
+shape	checklist_cost	Checklist Cost	Management Tools	#E7157B	none
+shape	checklist_fault_tolerant	Checklist Fault Tolerant	Management Tools	#E7157B	none
+shape	checklist_performance	Checklist Performance	Management Tools	#E7157B	none
+shape	checklist_security	Checklist Security	Management Tools	#E7157B	none
+shape	systems_manager_opscenter	OpsCenter	Management Tools	#E7157B	none
+shape	cloud_digital_interface	Cloud Digital Interface	Media Services	#ED7100	none
+shape	mediaconnect_gateway	MediaConnect Gateway	Media Services	#ED7100	none
+shape	application_discovery_service_aws_agentless_collector	Agentless Collector	Migration & Modernization	#01A88D	none
+shape	application_discovery_service_aws_discovery_agent	Discovery Agent	Migration & Modernization	#01A88D	none
+shape	application_discovery_service_migration_evaluator_collector	Migration Evaluator Collector	Migration & Modernization	#01A88D	none
+shape	agent2	Agent	Migration & Modernization	#01A88D	none
+shape	datasync_discovery	Datasync Discovery	Migration & Modernization	#01A88D	none
+shape	mainframe_modernization_analyzer	Mainframe Modernization Analyzer	Migration & Modernization	#01A88D	none
+shape	mainframe_modernization_compiler	Mainframe Modernization Compiler	Migration & Modernization	#01A88D	none
+shape	mainframe_modernization_converter	Mainframe Modernization Converter	Migration & Modernization	#01A88D	none
+shape	mainframe_modernization_developer	Mainframe Modernization Developer	Migration & Modernization	#01A88D	none
+shape	mainframe_modernization_runtime	Mainframe Modernization Runtime	Migration & Modernization	#01A88D	none
+shape	transfer_family_aws_as2	AS2	Migration & Modernization	#01A88D	none
+shape	transfer_for_ftp_resource	FTP	Migration & Modernization	#01A88D	none
+shape	transfer_for_ftps_resource	FTPS	Migration & Modernization	#01A88D	none
+shape	transfer_for_sftp_resource	SFTP	Migration & Modernization	#01A88D	none
+shape	download_distribution	Download Distribution	Network & Content Delivery	#8C4FFF	none
+shape	cloudfront_functions	CloudFront Functions	Network & Content Delivery	#8C4FFF	none
+shape	edge_location	Edge Location	Network & Content Delivery	#8C4FFF	none
+shape	streaming_distribution	Streaming Distribution	Network & Content Delivery	#8C4FFF	none
+shape	route_53_readiness_checks	Route 53 Readiness Checks	Network & Content Delivery	#8C4FFF	none
+shape	hosted_zone	Hosted Zone	Network & Content Delivery	#8C4FFF	none
+shape	vpc_carrier_gateway	VPC Carrier Gateway	Network & Content Delivery	#8C4FFF	none
+shape	route_53_resolver	Route 53 Resolver	Network & Content Delivery	#8C4FFF	none
+shape	route_53_resolver_dns_firewall	Route 53 Resolver DNS Firewall	Network & Content Delivery	#8C4FFF	none
+shape	route_53_resolver_query_logging	Route 53 Resolver Query Logging	Network & Content Delivery	#8C4FFF	none
+shape	route_table	Route Table	Network & Content Delivery	#8C4FFF	none
+shape	route_53_routing_controls	Route 53 Routing Controls	Network & Content Delivery	#8C4FFF	none
+shape	customer_gateway	VPC Customer Gateway	Network & Content Delivery	#8C4FFF	none
+shape	elastic_network_adapter	Elastic Network Adapter	Network & Content Delivery	#8C4FFF	none
+shape	elastic_network_interface	Elastic Network Interface	Network & Content Delivery	#8C4FFF	none
+shape	endpoints	Endpoints	Network & Content Delivery	#8C4FFF	none
+shape	flow_logs	Flow Logs	Network & Content Delivery	#8C4FFF	none
+shape	gateway	Gateway	Network & Content Delivery	#8C4FFF	none
+shape	transit_gateway_attachment	Transit Gateway Attachment	Network & Content Delivery	#8C4FFF	none
+shape	internet_gateway	Internet Gateway	Network & Content Delivery	#8C4FFF	none
+shape	mesh	Mesh	Network & Content Delivery	#8C4FFF	none
+shape	nat_gateway	NAT Gateway	Network & Content Delivery	#8C4FFF	none
+shape	vpc_network_access_analyzer	VPC Network Access Analyzer	Network & Content Delivery	#8C4FFF	none
+shape	namespace	Namespace	Network & Content Delivery	#8C4FFF	none
+shape	network_access_control_list	Network Access Control List	Network & Content Delivery	#8C4FFF	none
+shape	peering	Peering Connection	Network & Content Delivery	#8C4FFF	none
+shape	vpc_reachability_analyzer	VPC Reachability Analyzer	Network & Content Delivery	#8C4FFF	none
+shape	resource	Resource	Network & Content Delivery	#8C4FFF	none
+shape	cloud_wan_segment_network	Cloud WAN Segment Network	Network & Content Delivery	#8C4FFF	none
+shape	cloud_wan_core_network_edge	Cloud WAN Core Network Edge	Network & Content Delivery	#8C4FFF	none
+shape	cloud_wan_transit_gateway_route_table_attachment	Cloud WAN Transit Gateway Route Table Attachment	Network & Content Delivery	#8C4FFF	none
+shape	cloud_wan_virtual_pop	Cloud WAN Virtual PoP	Network & Content Delivery	#8C4FFF	none
+shape	service	Service	Network & Content Delivery	#8C4FFF	none
+shape	application_load_balancer	Application Load Balancer	Network & Content Delivery	#8C4FFF	none
+shape	classic_load_balancer	Classic Load Balancer	Network & Content Delivery	#8C4FFF	none
+shape	gateway_load_balancer	Gateway Load Balancer	Network & Content Delivery	#8C4FFF	none
+shape	router	Router	Network & Content Delivery	#8C4FFF	none
+shape	virtual_gateway	Virtual Gateway	Network & Content Delivery	#8C4FFF	none
+shape	virtual_node	Virtual Node	Network & Content Delivery	#8C4FFF	none
+shape	virtual_router	Virtual Router	Network & Content Delivery	#8C4FFF	none
+shape	virtual_service	Virtual Service	Network & Content Delivery	#8C4FFF	none
+shape	vpn_connection	VPN Connection	Network & Content Delivery	#8C4FFF	none
+shape	vpn_gateway	VPN Gateway	Network & Content Delivery	#8C4FFF	none
+shape	vpc_traffic_mirroring	Traffic Mirroring	Network & Content Delivery	#8C4FFF	none
+shape	vpc_virtual_private_cloud_vpc	VPC	Network & Content Delivery	#8C4FFF	none
+shape	network_load_balancer	Network Load Balancer	Network & Content Delivery	#8C4FFF	none
+shape	braket_chandelier	Braket Chandelier	Quantum Technologies	#ED7100	none
+shape	braket_chip	Braket Chip	Quantum Technologies	#ED7100	none
+shape	braket_embedded_simulator	Braket Embedded Simulator	Quantum Technologies	#ED7100	none
+shape	braket_managed_simulator	Braket Managed Simulator	Quantum Technologies	#ED7100	none
+shape	braket_noise_simulator	Braket Noise Simulator	Quantum Technologies	#ED7100	none
+shape	braket_qpu	Braket QPU	Quantum Technologies	#ED7100	none
+shape	braket_simulator	Braket Simulator	Quantum Technologies	#ED7100	none
+shape	braket_simulator_1	Braket Simulator	Quantum Technologies	#ED7100	none
+shape	braket_simulator_2	Braket Simulator	Quantum Technologies	#ED7100	none
+shape	braket_simulator_3	Braket Simulator	Quantum Technologies	#ED7100	none
+shape	braket_simulator_4	Braket Simulator	Quantum Technologies	#ED7100	none
+shape	braket_state_vector	Braket State Vector	Quantum Technologies	#ED7100	none
+shape	braket_tensor_network	Braket Tensor Network	Quantum Technologies	#ED7100	none
+shape	access_analyzer	IAM Access Analyzer	Security & Identity	#DD344C	none
+shape	identity_access_management_iam_roles_anywhere	IAM Roles Anywhere	Security & Identity	#DD344C	none
+shape	ad_connector	AD Connector	Security & Identity	#DD344C	none
+shape	aws_managed_microsoft_ad	AWS Managed Microsoft AD	Security & Identity	#DD344C	none
+shape	agent	Agent	Security & Identity	#DD344C	none
+shape	certificate_manager_2	Certificate Authority	Security & Identity	#DD344C	none
+shape	addon	Add-on	Security & Identity	#DD344C	none
+shape	sts	STS	Security & Identity	#DD344C	none
+shape	sts_alternate	STS	Security & Identity	#DD344C	none
+shape	data_encryption_key	Data Encryption Key	Security & Identity	#DD344C	none
+shape	encrypted_data	Encrypted Data	Security & Identity	#DD344C	none
+shape	long_term_security_credential	Long Term Security Credential	Security & Identity	#DD344C	none
+shape	mfa_token	MFA Token	Security & Identity	#DD344C	none
+shape	permissions	Permissions	Security & Identity	#DD344C	none
+shape	role	Role	Security & Identity	#DD344C	none
+shape	temporary_security_credential	Temporary Security Credential	Security & Identity	#DD344C	none
+shape	key_management_service_external_key_store	Key Management Service External Key Store	Security & Identity	#DD344C	none
+shape	network_firewall_endpoints	Network Firewall Endpoints	Security & Identity	#DD344C	none
+shape	managed_ms_ad	Managed MS AD	Security & Identity	#DD344C	none
+shape	organizations_organizational_unit	Organizations Organizational Unit	Security & Identity	#DD344C	none
+shape	finding	Finding	Security & Identity	#DD344C	none
+shape	waf_bad_bot	WAF Bad Bot	Security & Identity	#DD344C	none
+shape	waf_bot	WAF Bot	Security & Identity	#DD344C	none
+shape	waf_bot_control	WAF Bot Control	Security & Identity	#DD344C	none
+shape	waf_labels	WAF Labels	Security & Identity	#DD344C	none
+shape	waf_managed_rule	WAF Managed Rule	Security & Identity	#DD344C	none
+shape	waf_rule	WAF Rule	Security & Identity	#DD344C	none
+shape	filtering_rule	Filtering Rule	Security & Identity	#DD344C	none
+shape	simple_ad	Simple AD	Security & Identity	#DD344C	none
+shape	elastic_block_store_amazon_data_lifecycle_manager	Elastic Block Store Amazon Data Lifecycle Manager	Storage	#7AA116	none
+shape	snapshot	Snapshot	Storage	#7AA116	none
+shape	volume	Volume	Storage	#7AA116	none
+shape	elastic_block_store_volume_gp3	Elastic Block Store Volume gp3	Storage	#7AA116	none
+shape	elastic_file_system_elastic_throughput	Elastic File System Elastic Throughput	Storage	#7AA116	none
+shape	file_gateway	File Gateway	Storage	#7AA116	none
+shape	fsx_file_gateway	FSx File Gateway	Storage	#7AA116	none
+shape	s3_file_gateway	S3 File Gateway	Storage	#7AA116	none
+shape	file_system	File System	Storage	#7AA116	none
+shape	elastic_file_system_intelligent_tiering	Elastic File System Intelligent Tiering	Storage	#7AA116	none
+shape	elastic_file_system_one_zone	Elastic File System One Zone	Storage	#7AA116	none
+shape	elastic_file_system_infrequent_access	Elastic File System Standard Infrequent Access	Storage	#7AA116	none
+shape	elastic_file_system_one_zone_infrequent_access	Elastic File System One Zone Infrequent Access	Storage	#7AA116	none
+shape	elastic_file_system_standard	Elastic File System Standard	Storage	#7AA116	none
+shape	file_cache_hybrid_nfs_linked_datasets	File Cache Hybrid NFS Linked Datasets	Storage	#7AA116	none
+shape	file_cache_on_premises_nfs_linked_datasets	File Cache On Premises NFS Linked Datasets	Storage	#7AA116	none
+shape	file_cache_s3_linked_datasets	File Cache S3 Linked Datasets	Storage	#7AA116	none
+shape	general_access_points	Access Points	Storage	#7AA116	none
+shape	archive	Vault	Storage	#7AA116	none
+shape	backup_audit_manager	Backup Audit Manager	Storage	#7AA116	none
+shape	aws_backup_for_aws_cloudformation	Backup for AWS CloudFormation	Storage	#7AA116	none
+shape	aws_backup_support_for_amazon_fsx_for_netapp_ontap	Backup Support for Amazon FSX for NetApp ONTAP	Storage	#7AA116	none
+shape	backup_aws_backup_support_for_amazon_s3	Backup AWS Backup Support for Amazon S3	Storage	#7AA116	none
+shape	backup_aws_backup_support_for_vmware_workloads	Backup AWS Backup Support for VMware Workloads	Storage	#7AA116	none
+shape	backup_plan	Backup Plan	Storage	#7AA116	none
+shape	backup_restore	Backup Restore	Storage	#7AA116	none
+shape	backup_vault	Backup Vault	Storage	#7AA116	none
+shape	backup_compliance_reporting	Backup Compliance Reporting	Storage	#7AA116	none
+shape	backup_compute	Backup Compute	Storage	#7AA116	none
+shape	backup_database	Backup Database	Storage	#7AA116	none
+shape	backup_gateway	Backup Gateway	Storage	#7AA116	none
+shape	aws_backup_legal_hold	Backup Legal Hold	Storage	#7AA116	none
+shape	backup_recovery_point_objective	Backup Recovery Point Objective	Storage	#7AA116	none
+shape	backup_recovery_time_objective	Backup Recovery Time Objective	Storage	#7AA116	none
+shape	backup_storage	Backup Storage	Storage	#7AA116	none
+shape	aws_backup_vault_lock	Backup Vault Lock	Storage	#7AA116	none
+shape	backup_virtual_machine	Backup Virtual Machine	Storage	#7AA116	none
+shape	backup_virtual_machine_monitor	Backup Virtual Machine Monitor	Storage	#7AA116	none
+shape	vault	Archive	Storage	#7AA116	none
+shape	bucket	Bucket	Storage	#7AA116	none
+shape	intelligent_tiering	Intelligent Tiering	Storage	#7AA116	none
+shape	s3_multi_region_access_points	S3 Multi-Region Access Points	Storage	#7AA116	none
+shape	s3_object_lambda	S3 Object Lambda	Storage	#7AA116	none
+shape	s3_object_lambda_access_points	S3 Object Lambda Access Points	Storage	#7AA116	none
+shape	s3_object_lock	S3 Object Lock	Storage	#7AA116	none
+shape	s3_on_outposts	S3 On Outposts	Storage	#7AA116	none
+shape	standard_ia	Standard IA	Storage	#7AA116	none
+shape	s3_storage_lens	S3 Storage Lens	Storage	#7AA116	none
+shape	s3_tables	S3 Tables	Storage	#7AA116	none
+shape	s3_vectors	S3 Vectors	Storage	#7AA116	none
+shape	one_zone_ia	One Zone IA	Storage	#7AA116	none
+shape	glacier	Glacier Flexible Retrieval	Storage	#7AA116	none
+shape	simple_storage_service_s3_glacier_instant_retrieval	Glacier Instant Retrieval	Storage	#7AA116	none
+shape	glacier_deep_archive	Glacier Deep Archive	Storage	#7AA116	none
+shape	bucket_with_objects	Bucket with Objects	Storage	#7AA116	none
+shape	simple_storage_service_directory_bucket	S3 Directory Bucket	Storage	#7AA116	none
+shape	replication	Replication	Storage	#7AA116	none
+shape	replication_time_control	Replication Time Control	Storage	#7AA116	none
+shape	s3_select	S3 Select	Storage	#7AA116	none
+shape	object	Object	Storage	#7AA116	none
+shape	s3_batch_operations	S3 Batch Operations	Storage	#7AA116	none
+shape	s3_express_one_zone	S3 Express One-Zone	Storage	#7AA116	none
+shape	s3_files	S3 Files	Storage	#7AA116	none
+shape	import_export	Snowball Import Export	Storage	#7AA116	none
+shape	tape_gateway	Tape Gateway	Storage	#7AA116	none
+shape	volume_gateway	Volume Gateway	Storage	#7AA116	none
+shape	cached_volume	Cached Volume	Storage	#7AA116	none
+shape	non_cached_volume	Non-Cached Volume	Storage	#7AA116	none
+shape	virtual_tape_library	Virtual Tape Library	Storage	#7AA116	none
+shape	multiple_volumes_resource	Multiple Volumes	Storage	#7AA116	none
+shape	vpc_access_points	VPC Access Points	Storage	#7AA116	none
